@@ -14,6 +14,9 @@
         <field name="name" class="java.lang.String">
             <fieldDescription><![CDATA[name]]></fieldDescription>
         </field>
+        <field name="grade" class="java.lang.String">
+            <fieldDescription><![CDATA[grade]]></fieldDescription>
+        </field>
         <field name="score" class="java.lang.String">
             <fieldDescription><![CDATA[score]]></fieldDescription>
         </field>
@@ -207,6 +210,10 @@
     </field>
     <field name="final_selection" class="java.util.Collection">
         <fieldDescription><![CDATA[final_selection]]></fieldDescription>
+    </field>
+    <field name="final_total" class="java.lang.String">
+        <property name="net.sf.jasperreports.json.field.expression" value="final_total"/>
+        <fieldDescription><![CDATA[final_total]]></fieldDescription>
     </field>
     <field name="onb_attestation_conclusion" class="java.lang.String">
         <property name="net.sf.jasperreports.json.field.expression" value="onb_attestation_conclusion"/>
@@ -16440,14 +16447,14 @@
                 <text><![CDATA[Соңғы таңдау/Окончательный отбор]]></text>
             </staticText>
         </band>
-        <band height="50" splitType="Stretch">
+        <band height="70" splitType="Stretch">
             <componentElement>
-                <reportElement positionType="Float" stretchType="ContainerBottom" x="0" y="0" width="558" height="50" isPrintWhenDetailOverflows="true" uuid="f1a2b3c4-0002-4a2b-8c3d-000000000011"/>
+                <reportElement positionType="Float" stretchType="ContainerBottom" x="0" y="0" width="558" height="70" isPrintWhenDetailOverflows="true" uuid="f1a2b3c4-0002-4a2b-8c3d-000000000011"/>
                 <jr:list xmlns:jr="http://jasperreports.sourceforge.net/jasperreports/components" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports/components http://jasperreports.sourceforge.net/xsd/components.xsd" printOrder="Vertical">
                     <datasetRun subDataset="final_selection_ds" uuid="f1a2b3c4-0003-4a2b-8c3d-000000000012">
                         <dataSourceExpression><![CDATA[new net.sf.jasperreports.engine.data.JRMapCollectionDataSource($F{final_selection} == null ? new java.util.ArrayList() : (java.util.Collection) $F{final_selection})]]></dataSourceExpression>
                     </datasetRun>
-                    <jr:listContents height="50" width="558">
+                    <jr:listContents height="70" width="558">
                         <textField textAdjust="StretchHeight" isBlankWhenNull="true">
                             <reportElement positionType="Float" stretchType="ContainerBottom" mode="Opaque" x="0" y="0" width="558" height="30" isPrintWhenDetailOverflows="true" backcolor="#E7E6E6" uuid="f1a2b3c4-0004-4a2b-8c3d-000000000013"/>
                             <box>
@@ -16462,7 +16469,33 @@
                             <textFieldExpression><![CDATA[$F{name}]]></textFieldExpression>
                         </textField>
                         <staticText>
-                            <reportElement positionType="Float" stretchType="ContainerBottom" mode="Opaque" x="0" y="30" width="200" height="20" isPrintWhenDetailOverflows="true" backcolor="#E7E6E6" uuid="f1a2b3c4-0005-4a2b-8c3d-000000000014"/>
+                            <reportElement positionType="Float" stretchType="ContainerBottom" mode="Opaque" x="0" y="30" width="200" height="20" isPrintWhenDetailOverflows="true" backcolor="#E7E6E6" uuid="f1a2b3c4-0005-4a2b-8c3d-000000000018"/>
+                            <box leftPadding="5">
+                                <topPen lineWidth="1.0"/>
+                                <leftPen lineWidth="1.0"/>
+                                <bottomPen lineWidth="1.0"/>
+                                <rightPen lineWidth="1.0"/>
+                            </box>
+                            <textElement verticalAlignment="Middle">
+                                <font fontName="Times New Roman" size="10" pdfFontName="timesnewroman.ttf" pdfEncoding="Identity-H" isPdfEmbedded="true"/>
+                            </textElement>
+                            <text><![CDATA[Баға/Оценка]]></text>
+                        </staticText>
+                        <textField textAdjust="StretchHeight" isBlankWhenNull="true">
+                            <reportElement positionType="Float" stretchType="ContainerBottom" x="200" y="30" width="358" height="20" isPrintWhenDetailOverflows="true" uuid="f1a2b3c4-0006-4a2b-8c3d-000000000019"/>
+                            <box leftPadding="5">
+                                <topPen lineWidth="1.0"/>
+                                <leftPen lineWidth="1.0"/>
+                                <bottomPen lineWidth="1.0"/>
+                                <rightPen lineWidth="1.0"/>
+                            </box>
+                            <textElement verticalAlignment="Middle">
+                                <font fontName="Times New Roman" size="10" pdfFontName="timesnewroman.ttf" pdfEncoding="Identity-H" isPdfEmbedded="true"/>
+                            </textElement>
+                            <textFieldExpression><![CDATA[$F{grade}]]></textFieldExpression>
+                        </textField>
+                        <staticText>
+                            <reportElement positionType="Float" stretchType="ContainerBottom" mode="Opaque" x="0" y="50" width="200" height="20" isPrintWhenDetailOverflows="true" backcolor="#E7E6E6" uuid="f1a2b3c4-0005-4a2b-8c3d-000000000014"/>
                             <box leftPadding="5">
                                 <topPen lineWidth="1.0"/>
                                 <leftPen lineWidth="1.0"/>
@@ -16475,7 +16508,7 @@
                             <text><![CDATA[Балл]]></text>
                         </staticText>
                         <textField textAdjust="StretchHeight" isBlankWhenNull="true">
-                            <reportElement positionType="Float" stretchType="ContainerBottom" x="200" y="30" width="358" height="20" isPrintWhenDetailOverflows="true" uuid="f1a2b3c4-0006-4a2b-8c3d-000000000015"/>
+                            <reportElement positionType="Float" stretchType="ContainerBottom" x="200" y="50" width="358" height="20" isPrintWhenDetailOverflows="true" uuid="f1a2b3c4-0006-4a2b-8c3d-000000000015"/>
                             <box leftPadding="5">
                                 <topPen lineWidth="1.0"/>
                                 <leftPen lineWidth="1.0"/>
@@ -16490,6 +16523,47 @@
                     </jr:listContents>
                 </jr:list>
             </componentElement>
+        </band>
+        <band height="50" splitType="Stretch">
+            <staticText>
+                <reportElement positionType="Float" stretchType="ContainerBottom" mode="Opaque" x="0" y="0" width="558" height="30" isPrintWhenDetailOverflows="true" backcolor="#E7E6E6" uuid="f1a2b3c4-0007-4a2b-8c3d-000000000016"/>
+                <box>
+                    <topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+                    <leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+                    <bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+                    <rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+                </box>
+                <textElement textAlignment="Center" verticalAlignment="Middle">
+                    <font fontName="Times New Roman" size="10" isBold="true" pdfFontName="timesnewroman.ttf" pdfEncoding="Identity-H" isPdfEmbedded="true"/>
+                </textElement>
+                <text><![CDATA[Итоговый балл]]></text>
+            </staticText>
+            <staticText>
+                <reportElement positionType="Float" stretchType="ContainerBottom" mode="Opaque" x="0" y="30" width="200" height="20" isPrintWhenDetailOverflows="true" backcolor="#E7E6E6" uuid="f1a2b3c4-0008-4a2b-8c3d-000000000021"/>
+                <box leftPadding="5">
+                    <topPen lineWidth="1.0"/>
+                    <leftPen lineWidth="1.0"/>
+                    <bottomPen lineWidth="1.0"/>
+                    <rightPen lineWidth="1.0"/>
+                </box>
+                <textElement verticalAlignment="Middle">
+                    <font fontName="Times New Roman" size="10" pdfFontName="timesnewroman.ttf" pdfEncoding="Identity-H" isPdfEmbedded="true"/>
+                </textElement>
+                <text><![CDATA[Балл]]></text>
+            </staticText>
+            <textField textAdjust="StretchHeight" isBlankWhenNull="true">
+                <reportElement positionType="Float" stretchType="ContainerBottom" x="200" y="30" width="358" height="20" isPrintWhenDetailOverflows="true" uuid="f1a2b3c4-0009-4a2b-8c3d-000000000017"/>
+                <box leftPadding="5">
+                    <topPen lineWidth="1.0"/>
+                    <leftPen lineWidth="1.0"/>
+                    <bottomPen lineWidth="1.0"/>
+                    <rightPen lineWidth="1.0"/>
+                </box>
+                <textElement verticalAlignment="Middle">
+                    <font fontName="Times New Roman" size="10" isBold="true" pdfFontName="timesnewroman.ttf" pdfEncoding="Identity-H" isPdfEmbedded="true"/>
+                </textElement>
+                <textFieldExpression><![CDATA[$F{final_total}]]></textFieldExpression>
+            </textField>
         </band>
     </detail>
 </jasperReport>
