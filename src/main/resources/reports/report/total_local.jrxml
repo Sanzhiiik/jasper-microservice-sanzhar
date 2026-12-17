@@ -2186,8 +2186,21 @@
         <property name="net.sf.jasperreports.json.field.expression" value="psy_doc_iq_score"/>
         <fieldDescription><![CDATA[psy_doc_iq_score]]></fieldDescription>
     </field>
+    <field name="user_fio" class="java.lang.String">
+        <property name="net.sf.jasperreports.json.field.expression" value="user_fio"/>
+        <fieldDescription><![CDATA[user_fio]]></fieldDescription>
+    </field>
+    <field name="user_ip" class="java.lang.String">
+        <property name="net.sf.jasperreports.json.field.expression" value="user_ip"/>
+        <fieldDescription><![CDATA[user_ip]]></fieldDescription>
+    </field>
     <background>
-        <band splitType="Stretch"/>
+        <band height="760" splitType="Stretch">
+            <image scaleImage="RealSize" hAlign="Left" vAlign="Top">
+                <reportElement mode="Transparent" x="0" y="0" width="555" height="760" uuid="e1d2c3b4-a5f6-4718-9c0a-0b1c2d3e4f51"/>
+                <imageExpression><![CDATA[com.example.jaspertable.util.WatermarkUtil.create($F{user_fio}, $F{user_ip}, 555, 760)]]></imageExpression>
+            </image>
+        </band>
     </background>
     <detail>
         <band height="100" splitType="Stretch">
