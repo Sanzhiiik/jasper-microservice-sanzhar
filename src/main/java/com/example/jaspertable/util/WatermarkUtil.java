@@ -48,12 +48,14 @@ public final class WatermarkUtil {
      *
      * @param fio   full name of the user (may be {@code null})
      * @param ip    IP address of the user (may be {@code null})
+     * @param timeArg generated-at time (HH:mm:ss) supplied by the backend; when {@code null}
+     *        or blank the time is generated here (Almaty time)
      * @param width image width in pixels (use the report's printable width)
      * @param height image height in pixels (use the report's printable height)
      * @return a transparent ARGB image with the tiled diagonal watermark, or an empty
      *         transparent image when there is nothing to show
      */
-    public static BufferedImage create(String fio, String ip, int width, int height) {
+    public static BufferedImage create(String fio, String ip, String timeArg, int width, int height) {
         if (width <= 0) {
             width = 555;
         }
@@ -62,8 +64,11 @@ public final class WatermarkUtil {
         }
 
         String label = buildLabel(fio, ip);
-        // Time the report was generated (= when the user opened it). Hours:minutes:seconds, Almaty time.
-        String time = LocalTime.now(TIME_ZONE).format(TIME_FORMAT);
+        // Time the report was generated (= when the user opened it), HH:mm:ss.
+        // Preferred source: the value passed from the backend; if absent, generate it here (Almaty time).
+        String time = (timeArg == null || timeArg.trim().isEmpty())
+                ? LocalTime.now(TIME_ZONE).format(TIME_FORMAT)
+                : timeArg.trim();
 
         BufferedImage image = new BufferedImage(width, height, BufferedImage.TYPE_INT_ARGB);
         Graphics2D g = image.createGraphics();
