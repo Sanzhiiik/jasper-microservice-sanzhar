@@ -2229,6 +2229,29 @@
 				<text><![CDATA[Бұрынғы аты-жөні/Прежние установочные данные ]]></text>
 			</staticText>
         </band>
+        <band height="20" splitType="Stretch">
+            <property name="generated.nodata" value="true"/>
+            <property name="com.jaspersoft.studio.unit.height" value="px"/>
+            <printWhenExpression><![CDATA[!($F{last_name_before} != null && $F{last_name_before}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{last_name_before}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{last_name_before}.toString().trim())) && !($F{first_name_before} != null && $F{first_name_before}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{first_name_before}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{first_name_before}.toString().trim())) && !($F{patronymic_before} != null && $F{patronymic_before}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{patronymic_before}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{patronymic_before}.toString().trim())) && !($F{fio_change_date} != null && $F{fio_change_date}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{fio_change_date}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{fio_change_date}.toString().trim())) && !($F{change_reason} != null && $F{change_reason}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{change_reason}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{change_reason}.toString().trim()))]]></printWhenExpression>
+            <staticText>
+                <reportElement positionType="Float" mode="Opaque" x="0" y="0" width="558" height="20" backcolor="#E7E6E6" uuid="161a23df-6dc0-485a-9044-a3d6416c2578">
+                    <property name="com.jaspersoft.studio.unit.x" value="px"/>
+                    <property name="com.jaspersoft.studio.unit.y" value="px"/>
+                    <property name="com.jaspersoft.studio.unit.width" value="px"/>
+                    <property name="com.jaspersoft.studio.unit.height" value="px"/>
+                </reportElement>
+                <box>
+                    <topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+                    <leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+                    <bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+                    <rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+                </box>
+                <textElement textAlignment="Center" verticalAlignment="Middle">
+                    <font fontName="Times New Roman" size="10" pdfFontName="timesnewroman.ttf" pdfEncoding="Identity-H" isPdfEmbedded="true"/>
+                </textElement>
+                <text><![CDATA[Мәліметтер жоқ/Нет данных]]></text>
+            </staticText>
+        </band>
         <band height="30" splitType="Stretch">
             <property name="com.jaspersoft.studio.unit.height" value="px"/>
             <printWhenExpression><![CDATA[$F{last_name_before} != null && $F{last_name_before}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{last_name_before}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{last_name_before}.toString().trim())]]></printWhenExpression>
@@ -2571,6 +2594,29 @@
 				</textElement>
 				<text><![CDATA[Некені бұзу туралы мәліметтер/Сведения о расторжении брака]]></text>
 			</staticText>
+        </band>
+        <band height="20" splitType="Stretch">
+            <property name="generated.nodata" value="true"/>
+            <property name="com.jaspersoft.studio.unit.height" value="px"/>
+            <printWhenExpression><![CDATA[!($F{divorce_number_akt} != null && $F{divorce_number_akt}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{divorce_number_akt}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{divorce_number_akt}.toString().trim())) && !($F{divorce_certificate} != null && $F{divorce_certificate}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{divorce_certificate}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{divorce_certificate}.toString().trim())) && !($F{divorce_reg_date} != null && $F{divorce_reg_date}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{divorce_reg_date}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{divorce_reg_date}.toString().trim())) && !($F{divorce_spouse_iin} != null && $F{divorce_spouse_iin}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{divorce_spouse_iin}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{divorce_spouse_iin}.toString().trim())) && !($F{divorce_spouse_name} != null && $F{divorce_spouse_name}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{divorce_spouse_name}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{divorce_spouse_name}.toString().trim()))]]></printWhenExpression>
+            <staticText>
+                <reportElement positionType="Float" mode="Opaque" x="0" y="0" width="558" height="20" backcolor="#E7E6E6" uuid="647df7c8-5679-4483-835a-2d9e7a372334">
+                    <property name="com.jaspersoft.studio.unit.x" value="px"/>
+                    <property name="com.jaspersoft.studio.unit.y" value="px"/>
+                    <property name="com.jaspersoft.studio.unit.width" value="px"/>
+                    <property name="com.jaspersoft.studio.unit.height" value="px"/>
+                </reportElement>
+                <box>
+                    <topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+                    <leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+                    <bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+                    <rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+                </box>
+                <textElement textAlignment="Center" verticalAlignment="Middle">
+                    <font fontName="Times New Roman" size="10" pdfFontName="timesnewroman.ttf" pdfEncoding="Identity-H" isPdfEmbedded="true"/>
+                </textElement>
+                <text><![CDATA[Мәліметтер жоқ/Нет данных]]></text>
+            </staticText>
         </band>
         <band height="35" splitType="Stretch">
             <property name="com.jaspersoft.studio.unit.height" value="px"/>
@@ -2918,6 +2964,29 @@
 				<text><![CDATA[Туу туралы ақпарат/Сведения о рождении]]></text>
 			</staticText>
 		</band>
+        <band height="20" splitType="Stretch">
+            <property name="generated.nodata" value="true"/>
+            <property name="com.jaspersoft.studio.unit.height" value="px"/>
+            <printWhenExpression><![CDATA[!($F{birth_certificate_number} != null && $F{birth_certificate_number}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{birth_certificate_number}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{birth_certificate_number}.toString().trim())) && !($F{birth_certificate_date} != null && $F{birth_certificate_date}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{birth_certificate_date}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{birth_certificate_date}.toString().trim()))]]></printWhenExpression>
+            <staticText>
+                <reportElement positionType="Float" mode="Opaque" x="0" y="0" width="558" height="20" backcolor="#E7E6E6" uuid="010ee125-923a-4c46-bbff-11f985b431c3">
+                    <property name="com.jaspersoft.studio.unit.x" value="px"/>
+                    <property name="com.jaspersoft.studio.unit.y" value="px"/>
+                    <property name="com.jaspersoft.studio.unit.width" value="px"/>
+                    <property name="com.jaspersoft.studio.unit.height" value="px"/>
+                </reportElement>
+                <box>
+                    <topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+                    <leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+                    <bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+                    <rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+                </box>
+                <textElement textAlignment="Center" verticalAlignment="Middle">
+                    <font fontName="Times New Roman" size="10" pdfFontName="timesnewroman.ttf" pdfEncoding="Identity-H" isPdfEmbedded="true"/>
+                </textElement>
+                <text><![CDATA[Мәліметтер жоқ/Нет данных]]></text>
+            </staticText>
+        </band>
 		<band height="40" splitType="Stretch">
 			<property name="com.jaspersoft.studio.unit.height" value="px"/>
 			<printWhenExpression><![CDATA[$F{birth_certificate_number} != null && $F{birth_certificate_number}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{birth_certificate_number}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{birth_certificate_number}.toString().trim())]]></printWhenExpression>
@@ -3070,6 +3139,29 @@
 				</textElement>
 				<text><![CDATA[Туған жері/Место рождения]]></text>
 			</staticText>
+        </band>
+        <band height="20" splitType="Stretch">
+            <property name="generated.nodata" value="true"/>
+            <property name="com.jaspersoft.studio.unit.height" value="px"/>
+            <printWhenExpression><![CDATA[!($F{birth_country} != null && $F{birth_country}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{birth_country}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{birth_country}.toString().trim())) && !($F{birth_city} != null && $F{birth_city}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{birth_city}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{birth_city}.toString().trim())) && !($F{birth_region} != null && $F{birth_region}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{birth_region}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{birth_region}.toString().trim())) && !($F{birth_district} != null && $F{birth_district}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{birth_district}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{birth_district}.toString().trim()))]]></printWhenExpression>
+            <staticText>
+                <reportElement positionType="Float" mode="Opaque" x="0" y="0" width="558" height="20" backcolor="#E7E6E6" uuid="fbeca7ab-eaec-4d20-8329-3a5aabce6432">
+                    <property name="com.jaspersoft.studio.unit.x" value="px"/>
+                    <property name="com.jaspersoft.studio.unit.y" value="px"/>
+                    <property name="com.jaspersoft.studio.unit.width" value="px"/>
+                    <property name="com.jaspersoft.studio.unit.height" value="px"/>
+                </reportElement>
+                <box>
+                    <topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+                    <leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+                    <bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+                    <rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+                </box>
+                <textElement textAlignment="Center" verticalAlignment="Middle">
+                    <font fontName="Times New Roman" size="10" pdfFontName="timesnewroman.ttf" pdfEncoding="Identity-H" isPdfEmbedded="true"/>
+                </textElement>
+                <text><![CDATA[Мәліметтер жоқ/Нет данных]]></text>
+            </staticText>
         </band>
         <band height="30" splitType="Stretch">
             <property name="com.jaspersoft.studio.unit.height" value="px"/>
@@ -3369,6 +3461,29 @@
 				<text><![CDATA[ЖОО туралы мәлімет/Сведения о ВУЗе]]></text>
 			</staticText>
         </band>
+        <band height="20" splitType="Stretch">
+            <property name="generated.nodata" value="true"/>
+            <property name="com.jaspersoft.studio.unit.height" value="px"/>
+            <printWhenExpression><![CDATA[!($F{university_name} != null && $F{university_name}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{university_name}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{university_name}.toString().trim())) && !($F{university_fullname} != null && $F{university_fullname}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{university_fullname}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{university_fullname}.toString().trim())) && !($F{university_address} != null && $F{university_address}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{university_address}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{university_address}.toString().trim()))]]></printWhenExpression>
+            <staticText>
+                <reportElement positionType="Float" mode="Opaque" x="0" y="0" width="558" height="20" backcolor="#E7E6E6" uuid="91645ec1-06b0-48df-b6c5-d7c9a24c3cdb">
+                    <property name="com.jaspersoft.studio.unit.x" value="px"/>
+                    <property name="com.jaspersoft.studio.unit.y" value="px"/>
+                    <property name="com.jaspersoft.studio.unit.width" value="px"/>
+                    <property name="com.jaspersoft.studio.unit.height" value="px"/>
+                </reportElement>
+                <box>
+                    <topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+                    <leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+                    <bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+                    <rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+                </box>
+                <textElement textAlignment="Center" verticalAlignment="Middle">
+                    <font fontName="Times New Roman" size="10" pdfFontName="timesnewroman.ttf" pdfEncoding="Identity-H" isPdfEmbedded="true"/>
+                </textElement>
+                <text><![CDATA[Мәліметтер жоқ/Нет данных]]></text>
+            </staticText>
+        </band>
         <band height="40" splitType="Stretch">
             <property name="com.jaspersoft.studio.unit.height" value="px"/>
             <printWhenExpression><![CDATA[$F{university_name} != null && $F{university_name}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{university_name}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{university_name}.toString().trim())]]></printWhenExpression>
@@ -3587,6 +3702,29 @@
 				</textElement>
 				<text><![CDATA[Оқыту мәліметтері/Детали обучения]]></text>
 			</staticText>
+        </band>
+        <band height="20" splitType="Stretch">
+            <property name="generated.nodata" value="true"/>
+            <property name="com.jaspersoft.studio.unit.height" value="px"/>
+            <printWhenExpression><![CDATA[!($F{profession} != null && $F{profession}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{profession}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{profession}.toString().trim())) && !($F{degree_id} != null && $F{degree_id}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{degree_id}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{degree_id}.toString().trim())) && !($F{education_date_start} != null && $F{education_date_start}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{education_date_start}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{education_date_start}.toString().trim())) && !($F{education_date_end} != null && $F{education_date_end}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{education_date_end}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{education_date_end}.toString().trim())) && !($F{study_form} != null && $F{study_form}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{study_form}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{study_form}.toString().trim())) && !($F{study_language} != null && $F{study_language}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{study_language}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{study_language}.toString().trim())) && !($F{ent_ball} != null && $F{ent_ball}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{ent_ball}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{ent_ball}.toString().trim())) && !($F{gpa} != null && $F{gpa}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{gpa}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{gpa}.toString().trim()))]]></printWhenExpression>
+            <staticText>
+                <reportElement positionType="Float" mode="Opaque" x="0" y="0" width="558" height="20" backcolor="#E7E6E6" uuid="1561c519-65fd-4e20-96a2-704fc1e73b38">
+                    <property name="com.jaspersoft.studio.unit.x" value="px"/>
+                    <property name="com.jaspersoft.studio.unit.y" value="px"/>
+                    <property name="com.jaspersoft.studio.unit.width" value="px"/>
+                    <property name="com.jaspersoft.studio.unit.height" value="px"/>
+                </reportElement>
+                <box>
+                    <topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+                    <leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+                    <bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+                    <rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+                </box>
+                <textElement textAlignment="Center" verticalAlignment="Middle">
+                    <font fontName="Times New Roman" size="10" pdfFontName="timesnewroman.ttf" pdfEncoding="Identity-H" isPdfEmbedded="true"/>
+                </textElement>
+                <text><![CDATA[Мәліметтер жоқ/Нет данных]]></text>
+            </staticText>
         </band>
         <band height="30" splitType="Stretch">
             <property name="com.jaspersoft.studio.unit.height" value="px"/>
@@ -4125,6 +4263,29 @@
 				<text><![CDATA[Енбек қызметі/Трудовая деятельность]]></text>
 			</staticText>
         </band>
+        <band height="20" splitType="Stretch">
+            <property name="generated.nodata" value="true"/>
+            <property name="com.jaspersoft.studio.unit.height" value="px"/>
+            <printWhenExpression><![CDATA[!($F{work_name} != null && $F{work_name}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{work_name}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{work_name}.toString().trim())) && !($F{work_bin} != null && $F{work_bin}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{work_bin}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{work_bin}.toString().trim())) && !($F{work_start_date} != null && $F{work_start_date}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{work_start_date}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{work_start_date}.toString().trim())) && !($F{work_end_date} != null && $F{work_end_date}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{work_end_date}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{work_end_date}.toString().trim()))]]></printWhenExpression>
+            <staticText>
+                <reportElement positionType="Float" mode="Opaque" x="0" y="0" width="558" height="20" backcolor="#E7E6E6" uuid="7a35c024-7169-449e-b143-14f752060e15">
+                    <property name="com.jaspersoft.studio.unit.x" value="px"/>
+                    <property name="com.jaspersoft.studio.unit.y" value="px"/>
+                    <property name="com.jaspersoft.studio.unit.width" value="px"/>
+                    <property name="com.jaspersoft.studio.unit.height" value="px"/>
+                </reportElement>
+                <box>
+                    <topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+                    <leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+                    <bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+                    <rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+                </box>
+                <textElement textAlignment="Center" verticalAlignment="Middle">
+                    <font fontName="Times New Roman" size="10" pdfFontName="timesnewroman.ttf" pdfEncoding="Identity-H" isPdfEmbedded="true"/>
+                </textElement>
+                <text><![CDATA[Мәліметтер жоқ/Нет данных]]></text>
+            </staticText>
+        </band>
         <band height="40" splitType="Stretch">
             <property name="com.jaspersoft.studio.unit.height" value="px"/>
             <printWhenExpression><![CDATA[$F{work_name} != null && $F{work_name}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{work_name}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{work_name}.toString().trim())]]></printWhenExpression>
@@ -4430,6 +4591,29 @@
 				</textElement>
 				<text><![CDATA[Құқықбұзушылықтар бойынша мәліметтерді нақтылау/Детализация сведений по правонарушениям]]></text>
 			</staticText>
+        </band>
+        <band height="20" splitType="Stretch">
+            <property name="generated.nodata" value="true"/>
+            <property name="com.jaspersoft.studio.unit.height" value="px"/>
+            <printWhenExpression><![CDATA[!($F{criminal_record_case_number} != null && $F{criminal_record_case_number}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{criminal_record_case_number}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{criminal_record_case_number}.toString().trim())) && !($F{criminal_record_card_category} != null && $F{criminal_record_card_category}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{criminal_record_card_category}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{criminal_record_card_category}.toString().trim())) && !($F{criminal_record_court} != null && $F{criminal_record_court}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{criminal_record_court}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{criminal_record_court}.toString().trim())) && !($F{criminal_record_ascourt_date} != null && $F{criminal_record_ascourt_date}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{criminal_record_ascourt_date}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{criminal_record_ascourt_date}.toString().trim())) && !($F{criminal_record_indictment_organ} != null && $F{criminal_record_indictment_organ}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{criminal_record_indictment_organ}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{criminal_record_indictment_organ}.toString().trim())) && !($F{criminal_record_indictment_date} != null && $F{criminal_record_indictment_date}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{criminal_record_indictment_date}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{criminal_record_indictment_date}.toString().trim())) && !($F{criminal_record_main_qualification_article} != null && $F{criminal_record_main_qualification_article}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{criminal_record_main_qualification_article}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{criminal_record_main_qualification_article}.toString().trim())) && !($F{criminal_record_inv_qualification_article} != null && $F{criminal_record_inv_qualification_article}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{criminal_record_inv_qualification_article}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{criminal_record_inv_qualification_article}.toString().trim())) && !($F{criminal_record_main_special_part_qualification} != null && $F{criminal_record_main_special_part_qualification}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{criminal_record_main_special_part_qualification}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{criminal_record_main_special_part_qualification}.toString().trim())) && !($F{criminal_record_inv_special_part_qualification} != null && $F{criminal_record_inv_special_part_qualification}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{criminal_record_inv_special_part_qualification}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{criminal_record_inv_special_part_qualification}.toString().trim())) && !($F{criminal_record_crime_severity} != null && $F{criminal_record_crime_severity}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{criminal_record_crime_severity}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{criminal_record_crime_severity}.toString().trim())) && !($F{criminal_record_offense_character} != null && $F{criminal_record_offense_character}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{criminal_record_offense_character}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{criminal_record_offense_character}.toString().trim())) && !($F{criminal_record_crime_date} != null && $F{criminal_record_crime_date}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{criminal_record_crime_date}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{criminal_record_crime_date}.toString().trim())) && !($F{criminal_record_excitation_date} != null && $F{criminal_record_excitation_date}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{criminal_record_excitation_date}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{criminal_record_excitation_date}.toString().trim())) && !($F{criminal_record_entry_of_sentence_date} != null && $F{criminal_record_entry_of_sentence_date}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{criminal_record_entry_of_sentence_date}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{criminal_record_entry_of_sentence_date}.toString().trim())) && !($F{criminal_record_punish_fine_amount} != null && $F{criminal_record_punish_fine_amount}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{criminal_record_punish_fine_amount}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{criminal_record_punish_fine_amount}.toString().trim())) && !($F{criminal_record_punish_imprisonment_term} != null && $F{criminal_record_punish_imprisonment_term}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{criminal_record_punish_imprisonment_term}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{criminal_record_punish_imprisonment_term}.toString().trim())) && !($F{criminal_record_instance} != null && $F{criminal_record_instance}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{criminal_record_instance}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{criminal_record_instance}.toString().trim())) && !($F{criminal_file_status} != null && $F{criminal_file_status}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{criminal_file_status}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{criminal_file_status}.toString().trim()))]]></printWhenExpression>
+            <staticText>
+                <reportElement positionType="Float" mode="Opaque" x="0" y="0" width="558" height="20" backcolor="#E7E6E6" uuid="839a04d7-43c0-4927-8d17-6f73fb346638">
+                    <property name="com.jaspersoft.studio.unit.x" value="px"/>
+                    <property name="com.jaspersoft.studio.unit.y" value="px"/>
+                    <property name="com.jaspersoft.studio.unit.width" value="px"/>
+                    <property name="com.jaspersoft.studio.unit.height" value="px"/>
+                </reportElement>
+                <box>
+                    <topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+                    <leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+                    <bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+                    <rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+                </box>
+                <textElement textAlignment="Center" verticalAlignment="Middle">
+                    <font fontName="Times New Roman" size="10" pdfFontName="timesnewroman.ttf" pdfEncoding="Identity-H" isPdfEmbedded="true"/>
+                </textElement>
+                <text><![CDATA[Мәліметтер жоқ/Нет данных]]></text>
+            </staticText>
         </band>
         <band height="40" splitType="Stretch">
             <property name="com.jaspersoft.studio.unit.height" value="px"/>
@@ -5680,6 +5864,29 @@
 				<text><![CDATA[Әкімшілік құқық бұзушылықтар/Административные правонарушения]]></text>
 			</staticText>
         </band>
+        <band height="20" splitType="Stretch">
+            <property name="generated.nodata" value="true"/>
+            <property name="com.jaspersoft.studio.unit.height" value="px"/>
+            <printWhenExpression><![CDATA[!($F{admin_crime_case_number} != null && $F{admin_crime_case_number}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{admin_crime_case_number}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{admin_crime_case_number}.toString().trim())) && !($F{admin_crime_agency} != null && $F{admin_crime_agency}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{admin_crime_agency}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{admin_crime_agency}.toString().trim())) && !($F{admin_crime_start_date} != null && $F{admin_crime_start_date}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{admin_crime_start_date}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{admin_crime_start_date}.toString().trim())) && !($F{admin_crime_avs_name} != null && $F{admin_crime_avs_name}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{admin_crime_avs_name}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{admin_crime_avs_name}.toString().trim())) && !($F{admin_crime_qualification} != null && $F{admin_crime_qualification}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{admin_crime_qualification}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{admin_crime_qualification}.toString().trim())) && !($F{admin_crime_case_result} != null && $F{admin_crime_case_result}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{admin_crime_case_result}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{admin_crime_case_result}.toString().trim())) && !($F{admin_crime_main_penalty} != null && $F{admin_crime_main_penalty}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{admin_crime_main_penalty}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{admin_crime_main_penalty}.toString().trim())) && !($F{admin_crime_measures} != null && $F{admin_crime_measures}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{admin_crime_measures}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{admin_crime_measures}.toString().trim())) && !($F{admin_file_status} != null && $F{admin_file_status}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{admin_file_status}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{admin_file_status}.toString().trim()))]]></printWhenExpression>
+            <staticText>
+                <reportElement positionType="Float" mode="Opaque" x="0" y="0" width="558" height="20" backcolor="#E7E6E6" uuid="e4d6a2b8-55e9-4b06-b34a-8c668f9d66e3">
+                    <property name="com.jaspersoft.studio.unit.x" value="px"/>
+                    <property name="com.jaspersoft.studio.unit.y" value="px"/>
+                    <property name="com.jaspersoft.studio.unit.width" value="px"/>
+                    <property name="com.jaspersoft.studio.unit.height" value="px"/>
+                </reportElement>
+                <box>
+                    <topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+                    <leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+                    <bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+                    <rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+                </box>
+                <textElement textAlignment="Center" verticalAlignment="Middle">
+                    <font fontName="Times New Roman" size="10" pdfFontName="timesnewroman.ttf" pdfEncoding="Identity-H" isPdfEmbedded="true"/>
+                </textElement>
+                <text><![CDATA[Мәліметтер жоқ/Нет данных]]></text>
+            </staticText>
+        </band>
         <band height="50" splitType="Stretch">
             <property name="com.jaspersoft.studio.unit.height" value="px"/>
             <printWhenExpression><![CDATA[$F{admin_crime_case_number} != null && $F{admin_crime_case_number}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{admin_crime_case_number}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{admin_crime_case_number}.toString().trim())]]></printWhenExpression>
@@ -6277,6 +6484,29 @@
 				<text><![CDATA[Теріс себептермен мемлекеттік қызметтен шығару/Увольнение с государственной службы по отрицательным мотивам]]></text>
 			</staticText>
         </band>
+        <band height="20" splitType="Stretch">
+            <property name="generated.nodata" value="true"/>
+            <property name="com.jaspersoft.studio.unit.height" value="px"/>
+            <printWhenExpression><![CDATA[!($F{dismissal_work_place} != null && $F{dismissal_work_place}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{dismissal_work_place}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{dismissal_work_place}.toString().trim())) && !($F{dismissal_post} != null && $F{dismissal_post}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{dismissal_post}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{dismissal_post}.toString().trim())) && !($F{dismissal_indication} != null && $F{dismissal_indication}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{dismissal_indication}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{dismissal_indication}.toString().trim())) && !($F{dismissal_order_number} != null && $F{dismissal_order_number}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{dismissal_order_number}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{dismissal_order_number}.toString().trim())) && !($F{dismissal_order_date} != null && $F{dismissal_order_date}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{dismissal_order_date}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{dismissal_order_date}.toString().trim())) && !($F{dissmisal_file_status} != null && $F{dissmisal_file_status}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{dissmisal_file_status}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{dissmisal_file_status}.toString().trim()))]]></printWhenExpression>
+            <staticText>
+                <reportElement positionType="Float" mode="Opaque" x="0" y="0" width="558" height="20" backcolor="#E7E6E6" uuid="f7aec50b-dbbd-4652-b803-cb0217824bad">
+                    <property name="com.jaspersoft.studio.unit.x" value="px"/>
+                    <property name="com.jaspersoft.studio.unit.y" value="px"/>
+                    <property name="com.jaspersoft.studio.unit.width" value="px"/>
+                    <property name="com.jaspersoft.studio.unit.height" value="px"/>
+                </reportElement>
+                <box>
+                    <topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+                    <leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+                    <bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+                    <rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+                </box>
+                <textElement textAlignment="Center" verticalAlignment="Middle">
+                    <font fontName="Times New Roman" size="10" pdfFontName="timesnewroman.ttf" pdfEncoding="Identity-H" isPdfEmbedded="true"/>
+                </textElement>
+                <text><![CDATA[Мәліметтер жоқ/Нет данных]]></text>
+            </staticText>
+        </band>
         <band height="40" splitType="Stretch">
             <property name="com.jaspersoft.studio.unit.height" value="px"/>
             <printWhenExpression><![CDATA[$F{dismissal_work_place} != null && $F{dismissal_work_place}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{dismissal_work_place}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{dismissal_work_place}.toString().trim())]]></printWhenExpression>
@@ -6672,6 +6902,29 @@
 				<text><![CDATA[Әрекетке қабілеттілігі/Дееспособность]]></text>
 			</staticText>
         </band>
+        <band height="20" splitType="Stretch">
+            <property name="generated.nodata" value="true"/>
+            <property name="com.jaspersoft.studio.unit.height" value="px"/>
+            <printWhenExpression><![CDATA[!($F{capacity_status} != null && $F{capacity_status}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{capacity_status}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{capacity_status}.toString().trim())) && !($F{capable_number} != null && $F{capable_number}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{capable_number}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{capable_number}.toString().trim())) && !($F{capacity_date} != null && $F{capacity_date}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{capacity_date}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{capacity_date}.toString().trim()))]]></printWhenExpression>
+            <staticText>
+                <reportElement positionType="Float" mode="Opaque" x="0" y="0" width="558" height="20" backcolor="#E7E6E6" uuid="812c96ac-9f82-4634-b2c1-dd9b04130e0b">
+                    <property name="com.jaspersoft.studio.unit.x" value="px"/>
+                    <property name="com.jaspersoft.studio.unit.y" value="px"/>
+                    <property name="com.jaspersoft.studio.unit.width" value="px"/>
+                    <property name="com.jaspersoft.studio.unit.height" value="px"/>
+                </reportElement>
+                <box>
+                    <topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+                    <leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+                    <bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+                    <rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+                </box>
+                <textElement textAlignment="Center" verticalAlignment="Middle">
+                    <font fontName="Times New Roman" size="10" pdfFontName="timesnewroman.ttf" pdfEncoding="Identity-H" isPdfEmbedded="true"/>
+                </textElement>
+                <text><![CDATA[Мәліметтер жоқ/Нет данных]]></text>
+            </staticText>
+        </band>
         <band height="30" splitType="Stretch">
             <property name="com.jaspersoft.studio.unit.height" value="px"/>
             <printWhenExpression><![CDATA[$F{capacity_status} != null && $F{capacity_status}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{capacity_status}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{capacity_status}.toString().trim())]]></printWhenExpression>
@@ -6888,6 +7141,29 @@
 				</textElement>
 				<text><![CDATA[Психоневрологиялық диспансерлік есеп/Психоневрологический диспансерный учет]]></text>
 			</staticText>
+        </band>
+        <band height="20" splitType="Stretch">
+            <property name="generated.nodata" value="true"/>
+            <property name="com.jaspersoft.studio.unit.height" value="px"/>
+            <printWhenExpression><![CDATA[!($F{psycho_diagnosis} != null && $F{psycho_diagnosis}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{psycho_diagnosis}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{psycho_diagnosis}.toString().trim())) && !($F{psycho_begin_date} != null && $F{psycho_begin_date}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{psycho_begin_date}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{psycho_begin_date}.toString().trim())) && !($F{psycho_end_date} != null && $F{psycho_end_date}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{psycho_end_date}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{psycho_end_date}.toString().trim())) && !($F{psycho_end_reason} != null && $F{psycho_end_reason}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{psycho_end_reason}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{psycho_end_reason}.toString().trim())) && !($F{psycho_file_status} != null && $F{psycho_file_status}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{psycho_file_status}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{psycho_file_status}.toString().trim()))]]></printWhenExpression>
+            <staticText>
+                <reportElement positionType="Float" mode="Opaque" x="0" y="0" width="558" height="20" backcolor="#E7E6E6" uuid="2a1c97f3-1b78-4dd3-8b2e-28a16ea22166">
+                    <property name="com.jaspersoft.studio.unit.x" value="px"/>
+                    <property name="com.jaspersoft.studio.unit.y" value="px"/>
+                    <property name="com.jaspersoft.studio.unit.width" value="px"/>
+                    <property name="com.jaspersoft.studio.unit.height" value="px"/>
+                </reportElement>
+                <box>
+                    <topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+                    <leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+                    <bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+                    <rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+                </box>
+                <textElement textAlignment="Center" verticalAlignment="Middle">
+                    <font fontName="Times New Roman" size="10" pdfFontName="timesnewroman.ttf" pdfEncoding="Identity-H" isPdfEmbedded="true"/>
+                </textElement>
+                <text><![CDATA[Мәліметтер жоқ/Нет данных]]></text>
+            </staticText>
         </band>
         <band height="30" splitType="Stretch">
             <property name="com.jaspersoft.studio.unit.height" value="px"/>
@@ -7220,6 +7496,29 @@
 				<text><![CDATA[Наркологиялық диспансерлік есеп/Наркологический диспансерный учет]]></text>
 			</staticText>
         </band>
+        <band height="20" splitType="Stretch">
+            <property name="generated.nodata" value="true"/>
+            <property name="com.jaspersoft.studio.unit.height" value="px"/>
+            <printWhenExpression><![CDATA[!($F{narcology_diagnosis} != null && $F{narcology_diagnosis}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{narcology_diagnosis}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{narcology_diagnosis}.toString().trim())) && !($F{narcology_begin_date} != null && $F{narcology_begin_date}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{narcology_begin_date}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{narcology_begin_date}.toString().trim())) && !($F{narcology_end_date} != null && $F{narcology_end_date}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{narcology_end_date}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{narcology_end_date}.toString().trim())) && !($F{narcology_end_reason} != null && $F{narcology_end_reason}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{narcology_end_reason}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{narcology_end_reason}.toString().trim())) && !($F{narcology_file_status} != null && $F{narcology_file_status}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{narcology_file_status}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{narcology_file_status}.toString().trim()))]]></printWhenExpression>
+            <staticText>
+                <reportElement positionType="Float" mode="Opaque" x="0" y="0" width="558" height="20" backcolor="#E7E6E6" uuid="e9432f8e-ae94-4872-91de-2bb8ed08c2db">
+                    <property name="com.jaspersoft.studio.unit.x" value="px"/>
+                    <property name="com.jaspersoft.studio.unit.y" value="px"/>
+                    <property name="com.jaspersoft.studio.unit.width" value="px"/>
+                    <property name="com.jaspersoft.studio.unit.height" value="px"/>
+                </reportElement>
+                <box>
+                    <topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+                    <leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+                    <bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+                    <rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+                </box>
+                <textElement textAlignment="Center" verticalAlignment="Middle">
+                    <font fontName="Times New Roman" size="10" pdfFontName="timesnewroman.ttf" pdfEncoding="Identity-H" isPdfEmbedded="true"/>
+                </textElement>
+                <text><![CDATA[Мәліметтер жоқ/Нет данных]]></text>
+            </staticText>
+        </band>
         <band height="30" splitType="Stretch">
             <property name="com.jaspersoft.studio.unit.height" value="px"/>
             <printWhenExpression><![CDATA[$F{narcology_diagnosis} != null && $F{narcology_diagnosis}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{narcology_diagnosis}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{narcology_diagnosis}.toString().trim())]]></printWhenExpression>
@@ -7551,6 +7850,29 @@
 				<text><![CDATA[Фтизиопульмонологиялық диспансерлік есеп/Фтизиопульмонологический диспансерный учет]]></text>
 			</staticText>
         </band>
+        <band height="20" splitType="Stretch">
+            <property name="generated.nodata" value="true"/>
+            <property name="com.jaspersoft.studio.unit.height" value="px"/>
+            <printWhenExpression><![CDATA[!($F{phthisiopulmonology_diagnosis} != null && $F{phthisiopulmonology_diagnosis}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{phthisiopulmonology_diagnosis}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{phthisiopulmonology_diagnosis}.toString().trim())) && !($F{phthisiopulmonology_begin_date} != null && $F{phthisiopulmonology_begin_date}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{phthisiopulmonology_begin_date}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{phthisiopulmonology_begin_date}.toString().trim())) && !($F{phthisiopulmonology_end_date} != null && $F{phthisiopulmonology_end_date}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{phthisiopulmonology_end_date}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{phthisiopulmonology_end_date}.toString().trim())) && !($F{phthisiopulmonology_end_reason} != null && $F{phthisiopulmonology_end_reason}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{phthisiopulmonology_end_reason}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{phthisiopulmonology_end_reason}.toString().trim())) && !($F{phthisiopulmonology_file_status} != null && $F{phthisiopulmonology_file_status}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{phthisiopulmonology_file_status}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{phthisiopulmonology_file_status}.toString().trim()))]]></printWhenExpression>
+            <staticText>
+                <reportElement positionType="Float" mode="Opaque" x="0" y="0" width="558" height="20" backcolor="#E7E6E6" uuid="e07b4d3f-fd9b-4c5d-adc7-3090771c4dc9">
+                    <property name="com.jaspersoft.studio.unit.x" value="px"/>
+                    <property name="com.jaspersoft.studio.unit.y" value="px"/>
+                    <property name="com.jaspersoft.studio.unit.width" value="px"/>
+                    <property name="com.jaspersoft.studio.unit.height" value="px"/>
+                </reportElement>
+                <box>
+                    <topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+                    <leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+                    <bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+                    <rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+                </box>
+                <textElement textAlignment="Center" verticalAlignment="Middle">
+                    <font fontName="Times New Roman" size="10" pdfFontName="timesnewroman.ttf" pdfEncoding="Identity-H" isPdfEmbedded="true"/>
+                </textElement>
+                <text><![CDATA[Мәліметтер жоқ/Нет данных]]></text>
+            </staticText>
+        </band>
         <band height="30" splitType="Stretch">
             <property name="com.jaspersoft.studio.unit.height" value="px"/>
             <printWhenExpression><![CDATA[$F{phthisiopulmonology_diagnosis} != null && $F{phthisiopulmonology_diagnosis}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{phthisiopulmonology_diagnosis}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{phthisiopulmonology_diagnosis}.toString().trim())]]></printWhenExpression>
@@ -7881,6 +8203,29 @@
 				</textElement>
 				<text><![CDATA[Декларацияны тапсыру туралы мәліметтер/Сведения о сдаче декларации]]></text>
 			</staticText>
+        </band>
+        <band height="20" splitType="Stretch">
+            <property name="generated.nodata" value="true"/>
+            <property name="com.jaspersoft.studio.unit.height" value="px"/>
+            <printWhenExpression><![CDATA[!($F{declaration_type} != null && $F{declaration_type}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{declaration_type}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{declaration_type}.toString().trim())) && !($F{declaration_accept_date} != null && $F{declaration_accept_date}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{declaration_accept_date}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{declaration_accept_date}.toString().trim())) && !($F{declaration_number} != null && $F{declaration_number}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{declaration_number}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{declaration_number}.toString().trim())) && !($F{declaration_period} != null && $F{declaration_period}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{declaration_period}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{declaration_period}.toString().trim())) && !($F{declaration_tax_division} != null && $F{declaration_tax_division}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{declaration_tax_division}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{declaration_tax_division}.toString().trim()))]]></printWhenExpression>
+            <staticText>
+                <reportElement positionType="Float" mode="Opaque" x="0" y="0" width="558" height="20" backcolor="#E7E6E6" uuid="d8481936-0843-464b-ae6a-84ffd45d08ee">
+                    <property name="com.jaspersoft.studio.unit.x" value="px"/>
+                    <property name="com.jaspersoft.studio.unit.y" value="px"/>
+                    <property name="com.jaspersoft.studio.unit.width" value="px"/>
+                    <property name="com.jaspersoft.studio.unit.height" value="px"/>
+                </reportElement>
+                <box>
+                    <topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+                    <leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+                    <bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+                    <rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+                </box>
+                <textElement textAlignment="Center" verticalAlignment="Middle">
+                    <font fontName="Times New Roman" size="10" pdfFontName="timesnewroman.ttf" pdfEncoding="Identity-H" isPdfEmbedded="true"/>
+                </textElement>
+                <text><![CDATA[Мәліметтер жоқ/Нет данных]]></text>
+            </staticText>
         </band>
         <band height="40" splitType="Stretch">
             <property name="com.jaspersoft.studio.unit.height" value="px"/>
@@ -8248,6 +8593,29 @@
 				<text><![CDATA[ҰҚО жедел есепке алу бойынша тексеру / Проверка по оперативным учетам ОНБ ]]></text>
 			</staticText>
 		</band>
+        <band height="20" splitType="Stretch">
+            <property name="generated.nodata" value="true"/>
+            <property name="com.jaspersoft.studio.unit.height" value="px"/>
+            <printWhenExpression><![CDATA[!($F{akparat_status} != null && $F{akparat_status}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{akparat_status}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{akparat_status}.toString().trim())) && !($F{akparat_unit_name} != null && $F{akparat_unit_name}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{akparat_unit_name}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{akparat_unit_name}.toString().trim())) && !($F{akparat_number} != null && $F{akparat_number}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{akparat_number}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{akparat_number}.toString().trim())) && !($F{akparat_comments} != null && $F{akparat_comments}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{akparat_comments}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{akparat_comments}.toString().trim())) && !($F{akparat_create_date} != null && $F{akparat_create_date}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{akparat_create_date}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{akparat_create_date}.toString().trim()))]]></printWhenExpression>
+            <staticText>
+                <reportElement positionType="Float" mode="Opaque" x="0" y="0" width="558" height="20" backcolor="#E7E6E6" uuid="1ce7af81-ac7f-4594-b725-4714285c5e6f">
+                    <property name="com.jaspersoft.studio.unit.x" value="px"/>
+                    <property name="com.jaspersoft.studio.unit.y" value="px"/>
+                    <property name="com.jaspersoft.studio.unit.width" value="px"/>
+                    <property name="com.jaspersoft.studio.unit.height" value="px"/>
+                </reportElement>
+                <box>
+                    <topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+                    <leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+                    <bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+                    <rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+                </box>
+                <textElement textAlignment="Center" verticalAlignment="Middle">
+                    <font fontName="Times New Roman" size="10" pdfFontName="timesnewroman.ttf" pdfEncoding="Identity-H" isPdfEmbedded="true"/>
+                </textElement>
+                <text><![CDATA[Мәліметтер жоқ/Нет данных]]></text>
+            </staticText>
+        </band>
 		<band height="30" splitType="Stretch">
 			<property name="com.jaspersoft.studio.unit.height" value="px"/>
 			<printWhenExpression><![CDATA[$F{akparat_status} != null && $F{akparat_status}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{akparat_status}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{akparat_status}.toString().trim())]]></printWhenExpression>
@@ -8514,6 +8882,29 @@
 				<text><![CDATA[Анықталған мәліметтерді егжей-тегжейлі тексеру/Детализация выявленных КМ сведений]]></text>
 			</staticText>
 		</band>
+        <band height="20" splitType="Stretch">
+            <property name="generated.nodata" value="true"/>
+            <property name="com.jaspersoft.studio.unit.height" value="px"/>
+            <printWhenExpression><![CDATA[!($F{km_status} != null && $F{km_status}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{km_status}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{km_status}.toString().trim())) && !($F{km_department} != null && $F{km_department}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{km_department}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{km_department}.toString().trim())) && !($F{km_comments} != null && $F{km_comments}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{km_comments}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{km_comments}.toString().trim())) && !($F{km_create_date} != null && $F{km_create_date}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{km_create_date}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{km_create_date}.toString().trim()))]]></printWhenExpression>
+            <staticText>
+                <reportElement positionType="Float" mode="Opaque" x="0" y="0" width="558" height="20" backcolor="#E7E6E6" uuid="daadec55-b7f6-4f0d-926f-63c580a7e5b4">
+                    <property name="com.jaspersoft.studio.unit.x" value="px"/>
+                    <property name="com.jaspersoft.studio.unit.y" value="px"/>
+                    <property name="com.jaspersoft.studio.unit.width" value="px"/>
+                    <property name="com.jaspersoft.studio.unit.height" value="px"/>
+                </reportElement>
+                <box>
+                    <topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+                    <leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+                    <bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+                    <rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+                </box>
+                <textElement textAlignment="Center" verticalAlignment="Middle">
+                    <font fontName="Times New Roman" size="10" pdfFontName="timesnewroman.ttf" pdfEncoding="Identity-H" isPdfEmbedded="true"/>
+                </textElement>
+                <text><![CDATA[Мәліметтер жоқ/Нет данных]]></text>
+            </staticText>
+        </band>
 		<band height="30" splitType="Stretch">
 			<property name="com.jaspersoft.studio.unit.height" value="px"/>
 			<printWhenExpression><![CDATA[$F{km_status} != null && $F{km_status}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{km_status}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{km_status}.toString().trim())]]></printWhenExpression>
