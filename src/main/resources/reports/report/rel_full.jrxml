@@ -2208,9 +2208,9 @@
 				</staticText>
 			</frame>
 		</band>
-		<band height="50" splitType="Stretch">
-			<printWhenExpression><![CDATA[$F{last_name_before} != null && $F{last_name_before}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{last_name_before}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{last_name_before}.toString().trim())]]></printWhenExpression>
-			<staticText>
+		<band height="20" splitType="Stretch">
+            <property name="com.jaspersoft.studio.unit.height" value="px"/>
+            <staticText>
 				<reportElement positionType="Float" mode="Opaque" x="0" y="0" width="558" height="20" backcolor="#E7E6E6" uuid="79f8451b-b229-476b-94b0-e9cc1933b8af">
 					<property name="com.jaspersoft.studio.unit.x" value="px"/>
 					<property name="com.jaspersoft.studio.unit.y" value="px"/>
@@ -2228,8 +2228,12 @@
 				</textElement>
 				<text><![CDATA[Бұрынғы аты-жөні/Прежние установочные данные ]]></text>
 			</staticText>
-			<frame>
-				<reportElement positionType="Float" stretchType="ContainerBottom" x="0" y="20" width="558" height="30" isPrintWhenDetailOverflows="true" uuid="dfc33dd9-3cf4-4aeb-984b-8b78a4210dd4">
+        </band>
+        <band height="30" splitType="Stretch">
+            <property name="com.jaspersoft.studio.unit.height" value="px"/>
+            <printWhenExpression><![CDATA[$F{last_name_before} != null && $F{last_name_before}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{last_name_before}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{last_name_before}.toString().trim())]]></printWhenExpression>
+            <frame>
+				<reportElement positionType="Float" stretchType="ContainerBottom" x="0" y="0" width="558" height="30" isPrintWhenDetailOverflows="true" uuid="dfc33dd9-3cf4-4aeb-984b-8b78a4210dd4">
 					<property name="com.jaspersoft.studio.unit.x" value="px"/>
 					<property name="com.jaspersoft.studio.unit.y" value="px"/>
 					<property name="com.jaspersoft.studio.unit.width" value="px"/>
@@ -2288,7 +2292,7 @@
 					<textFieldExpression><![CDATA[$F{last_name_before_data}]]></textFieldExpression>
 				</textField>
 			</frame>
-		</band>
+        </band>
 		<band height="30" splitType="Stretch">
 			<property name="com.jaspersoft.studio.unit.height" value="px"/>
 			<printWhenExpression><![CDATA[$F{first_name_before} != null && $F{first_name_before}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{first_name_before}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{first_name_before}.toString().trim())]]></printWhenExpression>
@@ -2547,9 +2551,9 @@
 				</textField>
 			</frame>
 		</band>
-		<band height="55" splitType="Stretch">
-			<printWhenExpression><![CDATA[$F{divorce_number_akt} != null && $F{divorce_number_akt}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{divorce_number_akt}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{divorce_number_akt}.toString().trim())]]></printWhenExpression>
-			<staticText>
+		<band height="20" splitType="Stretch">
+            <property name="com.jaspersoft.studio.unit.height" value="px"/>
+            <staticText>
 				<reportElement positionType="Float" mode="Opaque" x="0" y="0" width="558" height="20" backcolor="#E7E6E6" uuid="b31072e9-6ad4-42d6-a0b9-15b830640697">
 					<property name="com.jaspersoft.studio.unit.x" value="px"/>
 					<property name="com.jaspersoft.studio.unit.y" value="px"/>
@@ -2567,8 +2571,12 @@
 				</textElement>
 				<text><![CDATA[Некені бұзу туралы мәліметтер/Сведения о расторжении брака]]></text>
 			</staticText>
-			<frame>
-				<reportElement positionType="Float" stretchType="ContainerBottom" x="0" y="20" width="558" height="35" isPrintWhenDetailOverflows="true" uuid="26cc6093-370c-4e01-8643-2ac5ef581f45">
+        </band>
+        <band height="35" splitType="Stretch">
+            <property name="com.jaspersoft.studio.unit.height" value="px"/>
+            <printWhenExpression><![CDATA[$F{divorce_number_akt} != null && $F{divorce_number_akt}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{divorce_number_akt}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{divorce_number_akt}.toString().trim())]]></printWhenExpression>
+            <frame>
+				<reportElement positionType="Float" stretchType="ContainerBottom" x="0" y="0" width="558" height="35" isPrintWhenDetailOverflows="true" uuid="26cc6093-370c-4e01-8643-2ac5ef581f45">
 					<property name="com.jaspersoft.studio.unit.x" value="px"/>
 					<property name="com.jaspersoft.studio.unit.y" value="px"/>
 					<property name="com.jaspersoft.studio.unit.width" value="px"/>
@@ -2629,7 +2637,7 @@
 					<textFieldExpression><![CDATA[$F{divorce_number_akt_data}]]></textFieldExpression>
 				</textField>
 			</frame>
-		</band>
+        </band>
 		<band height="40" splitType="Stretch">
 			<property name="com.jaspersoft.studio.unit.height" value="px"/>
 			<printWhenExpression><![CDATA[$F{divorce_certificate} != null && $F{divorce_certificate}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{divorce_certificate}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{divorce_certificate}.toString().trim())]]></printWhenExpression>
@@ -3042,9 +3050,9 @@
 				</textField>
 			</frame>
 		</band>
-		<band height="50" splitType="Stretch">
-			<printWhenExpression><![CDATA[$F{birth_country} != null && $F{birth_country}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{birth_country}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{birth_country}.toString().trim())]]></printWhenExpression>
-			<staticText>
+		<band height="20" splitType="Stretch">
+            <property name="com.jaspersoft.studio.unit.height" value="px"/>
+            <staticText>
 				<reportElement positionType="Float" mode="Opaque" x="0" y="0" width="558" height="20" backcolor="#E7E6E6" uuid="36eca1dc-17a2-4a98-a319-e0ba1d7422a0">
 					<property name="com.jaspersoft.studio.unit.x" value="px"/>
 					<property name="com.jaspersoft.studio.unit.y" value="px"/>
@@ -3062,8 +3070,12 @@
 				</textElement>
 				<text><![CDATA[Туған жері/Место рождения]]></text>
 			</staticText>
-			<frame>
-				<reportElement positionType="Float" stretchType="ContainerBottom" x="0" y="20" width="558" height="30" isPrintWhenDetailOverflows="true" uuid="2a02f292-b057-4e9c-8bae-4ed131d85018">
+        </band>
+        <band height="30" splitType="Stretch">
+            <property name="com.jaspersoft.studio.unit.height" value="px"/>
+            <printWhenExpression><![CDATA[$F{birth_country} != null && $F{birth_country}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{birth_country}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{birth_country}.toString().trim())]]></printWhenExpression>
+            <frame>
+				<reportElement positionType="Float" stretchType="ContainerBottom" x="0" y="0" width="558" height="30" isPrintWhenDetailOverflows="true" uuid="2a02f292-b057-4e9c-8bae-4ed131d85018">
 					<property name="com.jaspersoft.studio.unit.height" value="px"/>
 					<property name="com.jaspersoft.studio.unit.width" value="px"/>
 					<property name="com.jaspersoft.studio.unit.x" value="px"/>
@@ -3122,7 +3134,7 @@
 					<textFieldExpression><![CDATA[$F{birth_country_data}]]></textFieldExpression>
 				</textField>
 			</frame>
-		</band>
+        </band>
 		<band height="30" splitType="Stretch">
 			<property name="com.jaspersoft.studio.unit.height" value="px"/>
 			<printWhenExpression><![CDATA[$F{birth_city} != null && $F{birth_city}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{birth_city}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{birth_city}.toString().trim())]]></printWhenExpression>
@@ -3315,9 +3327,9 @@
 				</textField>
 			</frame>
 		</band>
-		<band height="90" splitType="Stretch">
-			<printWhenExpression><![CDATA[$F{university_name} != null && $F{university_name}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{university_name}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{university_name}.toString().trim())]]></printWhenExpression>
-			<staticText>
+		<band height="30" splitType="Stretch">
+            <property name="com.jaspersoft.studio.unit.height" value="px"/>
+            <staticText>
 				<reportElement positionType="Float" mode="Opaque" x="0" y="0" width="558" height="30" backcolor="#E7E6E6" uuid="e7dfe76c-0572-451e-a489-961b01ae83cb">
 					<property name="com.jaspersoft.studio.unit.x" value="px"/>
 					<property name="com.jaspersoft.studio.unit.y" value="px"/>
@@ -3335,8 +3347,33 @@
 				</textElement>
 				<text><![CDATA[Білімі туралы мәлімет/Сведения об образовании]]></text>
 			</staticText>
-			<frame>
-				<reportElement positionType="Float" stretchType="ContainerBottom" x="0" y="50" width="558" height="40" isPrintWhenDetailOverflows="true" uuid="99c1d52d-93f9-464e-9c14-a1618bbb5ae3">
+        </band>
+        <band height="20" splitType="Stretch">
+            <property name="com.jaspersoft.studio.unit.height" value="px"/>
+            <staticText>
+				<reportElement positionType="Float" mode="Opaque" x="0" y="0" width="558" height="20" backcolor="#E7E6E6" uuid="33d3ca90-4ff2-4b8d-8f43-1e0caa5a45e3">
+					<property name="com.jaspersoft.studio.unit.x" value="px"/>
+					<property name="com.jaspersoft.studio.unit.y" value="px"/>
+					<property name="com.jaspersoft.studio.unit.width" value="px"/>
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="Times New Roman" size="10" isBold="true" pdfFontName="timesnewroman.ttf" pdfEncoding="Identity-H" isPdfEmbedded="true"/>
+				</textElement>
+				<text><![CDATA[ЖОО туралы мәлімет/Сведения о ВУЗе]]></text>
+			</staticText>
+        </band>
+        <band height="40" splitType="Stretch">
+            <property name="com.jaspersoft.studio.unit.height" value="px"/>
+            <printWhenExpression><![CDATA[$F{university_name} != null && $F{university_name}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{university_name}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{university_name}.toString().trim())]]></printWhenExpression>
+            <frame>
+				<reportElement positionType="Float" stretchType="ContainerBottom" x="0" y="0" width="558" height="40" isPrintWhenDetailOverflows="true" uuid="99c1d52d-93f9-464e-9c14-a1618bbb5ae3">
 					<property name="com.jaspersoft.studio.unit.height" value="px"/>
 					<property name="com.jaspersoft.studio.unit.width" value="px"/>
 					<property name="com.jaspersoft.studio.unit.x" value="px"/>
@@ -3397,25 +3434,7 @@
 					<textFieldExpression><![CDATA[$F{university_name_data}]]></textFieldExpression>
 				</textField>
 			</frame>
-			<staticText>
-				<reportElement positionType="Float" mode="Opaque" x="0" y="30" width="558" height="20" backcolor="#E7E6E6" uuid="33d3ca90-4ff2-4b8d-8f43-1e0caa5a45e3">
-					<property name="com.jaspersoft.studio.unit.x" value="px"/>
-					<property name="com.jaspersoft.studio.unit.y" value="px"/>
-					<property name="com.jaspersoft.studio.unit.width" value="px"/>
-					<property name="com.jaspersoft.studio.unit.height" value="px"/>
-				</reportElement>
-				<box>
-					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
-					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
-					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
-					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
-				</box>
-				<textElement textAlignment="Center" verticalAlignment="Middle">
-					<font fontName="Times New Roman" size="10" isBold="true" pdfFontName="timesnewroman.ttf" pdfEncoding="Identity-H" isPdfEmbedded="true"/>
-				</textElement>
-				<text><![CDATA[ЖОО туралы мәлімет/Сведения о ВУЗе]]></text>
-			</staticText>
-		</band>
+        </band>
 		<band height="40" splitType="Stretch">
 			<property name="com.jaspersoft.studio.unit.height" value="px"/>
 			<printWhenExpression><![CDATA[$F{university_fullname} != null && $F{university_fullname}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{university_fullname}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{university_fullname}.toString().trim())]]></printWhenExpression>
@@ -3548,9 +3567,9 @@
 				</textField>
 			</frame>
 		</band>
-		<band height="50" splitType="Stretch">
-			<printWhenExpression><![CDATA[$F{profession} != null && $F{profession}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{profession}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{profession}.toString().trim())]]></printWhenExpression>
-			<staticText>
+		<band height="20" splitType="Stretch">
+            <property name="com.jaspersoft.studio.unit.height" value="px"/>
+            <staticText>
 				<reportElement positionType="Float" mode="Opaque" x="0" y="0" width="558" height="20" backcolor="#E7E6E6" uuid="b9f7c9bb-7d72-4ab7-a17d-00fdefbf7b0b">
 					<property name="com.jaspersoft.studio.unit.x" value="px"/>
 					<property name="com.jaspersoft.studio.unit.y" value="px"/>
@@ -3568,8 +3587,12 @@
 				</textElement>
 				<text><![CDATA[Оқыту мәліметтері/Детали обучения]]></text>
 			</staticText>
-			<frame>
-				<reportElement positionType="Float" stretchType="ContainerBottom" x="0" y="20" width="558" height="30" isPrintWhenDetailOverflows="true" uuid="23940654-58a9-430d-89a9-6355b0c26ed3">
+        </band>
+        <band height="30" splitType="Stretch">
+            <property name="com.jaspersoft.studio.unit.height" value="px"/>
+            <printWhenExpression><![CDATA[$F{profession} != null && $F{profession}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{profession}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{profession}.toString().trim())]]></printWhenExpression>
+            <frame>
+				<reportElement positionType="Float" stretchType="ContainerBottom" x="0" y="0" width="558" height="30" isPrintWhenDetailOverflows="true" uuid="23940654-58a9-430d-89a9-6355b0c26ed3">
 					<property name="com.jaspersoft.studio.unit.height" value="px"/>
 					<property name="com.jaspersoft.studio.unit.width" value="px"/>
 					<property name="com.jaspersoft.studio.unit.x" value="px"/>
@@ -3628,7 +3651,7 @@
 					<textFieldExpression><![CDATA[$F{profession_data}]]></textFieldExpression>
 				</textField>
 			</frame>
-		</band>
+        </band>
 		<band height="30" splitType="Stretch">
 			<property name="com.jaspersoft.studio.unit.height" value="px"/>
 			<printWhenExpression><![CDATA[$F{degree_id} != null && $F{degree_id}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{degree_id}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{degree_id}.toString().trim())]]></printWhenExpression>
@@ -4081,9 +4104,9 @@
 				</textField>
 			</frame>
 		</band>
-		<band height="70" splitType="Stretch">
-			<printWhenExpression><![CDATA[$F{work_name} != null && $F{work_name}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{work_name}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{work_name}.toString().trim())]]></printWhenExpression>
-			<staticText>
+		<band height="30" splitType="Stretch">
+            <property name="com.jaspersoft.studio.unit.height" value="px"/>
+            <staticText>
 				<reportElement positionType="Float" mode="Opaque" x="0" y="0" width="558" height="30" backcolor="#E7E6E6" uuid="20b377df-1faa-413b-8635-7e3bb066911f">
 					<property name="com.jaspersoft.studio.unit.x" value="px"/>
 					<property name="com.jaspersoft.studio.unit.y" value="px"/>
@@ -4101,8 +4124,12 @@
 				</textElement>
 				<text><![CDATA[Енбек қызметі/Трудовая деятельность]]></text>
 			</staticText>
-			<frame>
-				<reportElement positionType="Float" stretchType="ContainerBottom" x="0" y="30" width="558" height="40" isPrintWhenDetailOverflows="true" uuid="9ef1b518-50fc-4471-a6c7-e8e6ecc11a54">
+        </band>
+        <band height="40" splitType="Stretch">
+            <property name="com.jaspersoft.studio.unit.height" value="px"/>
+            <printWhenExpression><![CDATA[$F{work_name} != null && $F{work_name}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{work_name}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{work_name}.toString().trim())]]></printWhenExpression>
+            <frame>
+				<reportElement positionType="Float" stretchType="ContainerBottom" x="0" y="0" width="558" height="40" isPrintWhenDetailOverflows="true" uuid="9ef1b518-50fc-4471-a6c7-e8e6ecc11a54">
 					<property name="com.jaspersoft.studio.unit.height" value="px"/>
 					<property name="com.jaspersoft.studio.unit.width" value="px"/>
 					<property name="com.jaspersoft.studio.unit.x" value="px"/>
@@ -4163,7 +4190,7 @@
 					<textFieldExpression><![CDATA[$F{work_name_data}]]></textFieldExpression>
 				</textField>
 			</frame>
-		</band>
+        </band>
 		<band height="40" splitType="Stretch">
 			<property name="com.jaspersoft.studio.unit.height" value="px"/>
 			<printWhenExpression><![CDATA[$F{work_bin} != null && $F{work_bin}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{work_bin}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{work_bin}.toString().trim())]]></printWhenExpression>
@@ -4362,10 +4389,9 @@
 				</textField>
 			</frame>
 		</band>
-		<band height="90" splitType="Stretch">
-			<property name="com.jaspersoft.studio.unit.height" value="px"/>
-			<printWhenExpression><![CDATA[$F{criminal_record_case_number} != null && $F{criminal_record_case_number}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{criminal_record_case_number}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{criminal_record_case_number}.toString().trim())]]></printWhenExpression>
-			<staticText>
+		<band height="30" splitType="Stretch">
+            <property name="com.jaspersoft.studio.unit.height" value="px"/>
+            <staticText>
 				<reportElement positionType="Float" mode="Opaque" x="0" y="0" width="558" height="30" backcolor="#E7E6E6" uuid="0382e610-c28a-4903-8def-6a6997068ee9">
 					<property name="com.jaspersoft.studio.unit.x" value="px"/>
 					<property name="com.jaspersoft.studio.unit.width" value="px"/>
@@ -4383,8 +4409,11 @@
 				</textElement>
 				<text><![CDATA[Мемлекеттік органдардың базалары бойынша тексеру нәтижелері/Результаты проверки по базам государственных органов]]></text>
 			</staticText>
-			<staticText>
-				<reportElement positionType="Float" mode="Opaque" x="0" y="30" width="558" height="20" backcolor="#E7E6E6" uuid="80bee84b-1657-48b6-82e0-aff533110a54">
+        </band>
+        <band height="20" splitType="Stretch">
+            <property name="com.jaspersoft.studio.unit.height" value="px"/>
+            <staticText>
+				<reportElement positionType="Float" mode="Opaque" x="0" y="0" width="558" height="20" backcolor="#E7E6E6" uuid="80bee84b-1657-48b6-82e0-aff533110a54">
 					<property name="com.jaspersoft.studio.unit.x" value="px"/>
 					<property name="com.jaspersoft.studio.unit.width" value="px"/>
 					<property name="com.jaspersoft.studio.unit.y" value="px"/>
@@ -4401,8 +4430,12 @@
 				</textElement>
 				<text><![CDATA[Құқықбұзушылықтар бойынша мәліметтерді нақтылау/Детализация сведений по правонарушениям]]></text>
 			</staticText>
-			<frame>
-				<reportElement positionType="Float" stretchType="ContainerBottom" x="0" y="50" width="558" height="40" isPrintWhenDetailOverflows="true" uuid="17a04e72-c0b9-4da6-a321-b0105571cf31">
+        </band>
+        <band height="40" splitType="Stretch">
+            <property name="com.jaspersoft.studio.unit.height" value="px"/>
+            <printWhenExpression><![CDATA[$F{criminal_record_case_number} != null && $F{criminal_record_case_number}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{criminal_record_case_number}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{criminal_record_case_number}.toString().trim())]]></printWhenExpression>
+            <frame>
+				<reportElement positionType="Float" stretchType="ContainerBottom" x="0" y="0" width="558" height="40" isPrintWhenDetailOverflows="true" uuid="17a04e72-c0b9-4da6-a321-b0105571cf31">
 					<property name="com.jaspersoft.studio.unit.x" value="px"/>
 					<property name="com.jaspersoft.studio.unit.y" value="pixel"/>
 					<property name="com.jaspersoft.studio.unit.width" value="px"/>
@@ -4463,7 +4496,7 @@
 					<textFieldExpression><![CDATA[$F{criminal_record_case_number_data}]]></textFieldExpression>
 				</textField>
 			</frame>
-		</band>
+        </band>
 		<band height="40" splitType="Stretch">
 			<property name="com.jaspersoft.studio.unit.height" value="px"/>
 			<printWhenExpression><![CDATA[$F{criminal_record_card_category} != null && $F{criminal_record_card_category}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{criminal_record_card_category}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{criminal_record_card_category}.toString().trim())]]></printWhenExpression>
@@ -5626,10 +5659,9 @@
 				</textField>
 			</frame>
 		</band>
-		<band height="80" splitType="Stretch">
-			<property name="com.jaspersoft.studio.unit.height" value="px"/>
-			<printWhenExpression><![CDATA[$F{admin_crime_case_number} != null && $F{admin_crime_case_number}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{admin_crime_case_number}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{admin_crime_case_number}.toString().trim())]]></printWhenExpression>
-			<staticText>
+		<band height="30" splitType="Stretch">
+            <property name="com.jaspersoft.studio.unit.height" value="px"/>
+            <staticText>
 				<reportElement positionType="Float" mode="Opaque" x="0" y="0" width="558" height="30" backcolor="#E7E6E6" uuid="41e90c7a-2002-4cd9-a4fe-70c80debb051">
 					<property name="com.jaspersoft.studio.unit.x" value="px"/>
 					<property name="com.jaspersoft.studio.unit.width" value="px"/>
@@ -5647,8 +5679,12 @@
 				</textElement>
 				<text><![CDATA[Әкімшілік құқық бұзушылықтар/Административные правонарушения]]></text>
 			</staticText>
-			<frame>
-				<reportElement positionType="Float" stretchType="ContainerBottom" x="0" y="30" width="558" height="50" isPrintWhenDetailOverflows="true" uuid="54af335d-1e89-419d-b30e-8c9db35e425f">
+        </band>
+        <band height="50" splitType="Stretch">
+            <property name="com.jaspersoft.studio.unit.height" value="px"/>
+            <printWhenExpression><![CDATA[$F{admin_crime_case_number} != null && $F{admin_crime_case_number}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{admin_crime_case_number}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{admin_crime_case_number}.toString().trim())]]></printWhenExpression>
+            <frame>
+				<reportElement positionType="Float" stretchType="ContainerBottom" x="0" y="0" width="558" height="50" isPrintWhenDetailOverflows="true" uuid="54af335d-1e89-419d-b30e-8c9db35e425f">
 					<property name="com.jaspersoft.studio.unit.x" value="px"/>
 					<property name="com.jaspersoft.studio.unit.y" value="pixel"/>
 					<property name="com.jaspersoft.studio.unit.width" value="px"/>
@@ -5709,7 +5745,7 @@
 					<textFieldExpression><![CDATA[$F{admin_crime_case_number_data}]]></textFieldExpression>
 				</textField>
 			</frame>
-		</band>
+        </band>
 		<band height="60" splitType="Stretch">
 			<property name="com.jaspersoft.studio.unit.height" value="px"/>
 			<printWhenExpression><![CDATA[$F{admin_crime_agency} != null && $F{admin_crime_agency}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{admin_crime_agency}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{admin_crime_agency}.toString().trim())]]></printWhenExpression>
@@ -6220,10 +6256,9 @@
 				</textField>
 			</frame>
 		</band>
-		<band height="70" splitType="Stretch">
-			<property name="com.jaspersoft.studio.unit.height" value="px"/>
-			<printWhenExpression><![CDATA[$F{dismissal_work_place} != null && $F{dismissal_work_place}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{dismissal_work_place}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{dismissal_work_place}.toString().trim())]]></printWhenExpression>
-			<staticText>
+		<band height="30" splitType="Stretch">
+            <property name="com.jaspersoft.studio.unit.height" value="px"/>
+            <staticText>
 				<reportElement positionType="Float" mode="Opaque" x="0" y="0" width="558" height="30" backcolor="#E7E6E6" uuid="e4575889-229c-4d9e-87c6-9d65668e3a4e">
 					<property name="com.jaspersoft.studio.unit.x" value="px"/>
 					<property name="com.jaspersoft.studio.unit.width" value="px"/>
@@ -6241,8 +6276,12 @@
 				</textElement>
 				<text><![CDATA[Теріс себептермен мемлекеттік қызметтен шығару/Увольнение с государственной службы по отрицательным мотивам]]></text>
 			</staticText>
-			<frame>
-				<reportElement positionType="Float" stretchType="ContainerBottom" x="0" y="30" width="558" height="40" isPrintWhenDetailOverflows="true" uuid="91d1416d-156a-4984-987b-0d372e400450">
+        </band>
+        <band height="40" splitType="Stretch">
+            <property name="com.jaspersoft.studio.unit.height" value="px"/>
+            <printWhenExpression><![CDATA[$F{dismissal_work_place} != null && $F{dismissal_work_place}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{dismissal_work_place}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{dismissal_work_place}.toString().trim())]]></printWhenExpression>
+            <frame>
+				<reportElement positionType="Float" stretchType="ContainerBottom" x="0" y="0" width="558" height="40" isPrintWhenDetailOverflows="true" uuid="91d1416d-156a-4984-987b-0d372e400450">
 					<property name="com.jaspersoft.studio.unit.x" value="px"/>
 					<property name="com.jaspersoft.studio.unit.y" value="pixel"/>
 					<property name="com.jaspersoft.studio.unit.width" value="px"/>
@@ -6303,7 +6342,7 @@
 					<textFieldExpression><![CDATA[$F{dismissal_work_place_data}]]></textFieldExpression>
 				</textField>
 			</frame>
-		</band>
+        </band>
 		<band height="30" splitType="Stretch">
 			<property name="com.jaspersoft.studio.unit.height" value="px"/>
 			<printWhenExpression><![CDATA[$F{dismissal_post} != null && $F{dismissal_post}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{dismissal_post}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{dismissal_post}.toString().trim())]]></printWhenExpression>
@@ -6612,10 +6651,9 @@
 				</textField>
 			</frame>
 		</band>
-		<band height="60" splitType="Stretch">
-			<property name="com.jaspersoft.studio.unit.height" value="px"/>
-			<printWhenExpression><![CDATA[$F{capacity_status} != null && $F{capacity_status}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{capacity_status}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{capacity_status}.toString().trim())]]></printWhenExpression>
-			<staticText>
+		<band height="30" splitType="Stretch">
+            <property name="com.jaspersoft.studio.unit.height" value="px"/>
+            <staticText>
 				<reportElement positionType="Float" mode="Opaque" x="0" y="0" width="558" height="30" backcolor="#E7E6E6" uuid="b9541782-c944-45f0-849c-42621d1eaedc">
 					<property name="com.jaspersoft.studio.unit.x" value="px"/>
 					<property name="com.jaspersoft.studio.unit.width" value="px"/>
@@ -6633,8 +6671,12 @@
 				</textElement>
 				<text><![CDATA[Әрекетке қабілеттілігі/Дееспособность]]></text>
 			</staticText>
-			<frame>
-				<reportElement positionType="Float" stretchType="ContainerBottom" x="0" y="30" width="558" height="30" isPrintWhenDetailOverflows="true" uuid="3c98a8ef-f763-44a7-bb94-8a5238b79bf3">
+        </band>
+        <band height="30" splitType="Stretch">
+            <property name="com.jaspersoft.studio.unit.height" value="px"/>
+            <printWhenExpression><![CDATA[$F{capacity_status} != null && $F{capacity_status}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{capacity_status}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{capacity_status}.toString().trim())]]></printWhenExpression>
+            <frame>
+				<reportElement positionType="Float" stretchType="ContainerBottom" x="0" y="0" width="558" height="30" isPrintWhenDetailOverflows="true" uuid="3c98a8ef-f763-44a7-bb94-8a5238b79bf3">
 					<property name="com.jaspersoft.studio.unit.x" value="px"/>
 					<property name="com.jaspersoft.studio.unit.y" value="px"/>
 					<property name="com.jaspersoft.studio.unit.width" value="px"/>
@@ -6693,7 +6735,7 @@
 					<textFieldExpression><![CDATA[$F{capacity_status_data}]]></textFieldExpression>
 				</textField>
 			</frame>
-		</band>
+        </band>
 		<band height="40" splitType="Stretch">
 			<property name="com.jaspersoft.studio.unit.height" value="px"/>
 			<printWhenExpression><![CDATA[$F{capable_number} != null && $F{capable_number}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{capable_number}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{capable_number}.toString().trim())]]></printWhenExpression>
@@ -6826,10 +6868,9 @@
 				</textField>
 			</frame>
 		</band>
-		<band height="60" splitType="Stretch">
-			<property name="com.jaspersoft.studio.unit.height" value="px"/>
-			<printWhenExpression><![CDATA[$F{psycho_diagnosis} != null && $F{psycho_diagnosis}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{psycho_diagnosis}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{psycho_diagnosis}.toString().trim())]]></printWhenExpression>
-			<staticText>
+		<band height="30" splitType="Stretch">
+            <property name="com.jaspersoft.studio.unit.height" value="px"/>
+            <staticText>
 				<reportElement positionType="Float" mode="Opaque" x="0" y="0" width="558" height="30" backcolor="#E7E6E6" uuid="05aec90e-7e16-4d71-aae7-60cfaad38819">
 					<property name="com.jaspersoft.studio.unit.x" value="px"/>
 					<property name="com.jaspersoft.studio.unit.width" value="px"/>
@@ -6847,8 +6888,12 @@
 				</textElement>
 				<text><![CDATA[Психоневрологиялық диспансерлік есеп/Психоневрологический диспансерный учет]]></text>
 			</staticText>
-			<frame>
-				<reportElement positionType="Float" stretchType="ContainerBottom" x="0" y="30" width="558" height="30" isPrintWhenDetailOverflows="true" uuid="a70872e6-29f2-4d32-be41-5380911d7e55">
+        </band>
+        <band height="30" splitType="Stretch">
+            <property name="com.jaspersoft.studio.unit.height" value="px"/>
+            <printWhenExpression><![CDATA[$F{psycho_diagnosis} != null && $F{psycho_diagnosis}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{psycho_diagnosis}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{psycho_diagnosis}.toString().trim())]]></printWhenExpression>
+            <frame>
+				<reportElement positionType="Float" stretchType="ContainerBottom" x="0" y="0" width="558" height="30" isPrintWhenDetailOverflows="true" uuid="a70872e6-29f2-4d32-be41-5380911d7e55">
 					<property name="com.jaspersoft.studio.unit.x" value="px"/>
 					<property name="com.jaspersoft.studio.unit.y" value="px"/>
 					<property name="com.jaspersoft.studio.unit.width" value="px"/>
@@ -6907,7 +6952,7 @@
 					<textFieldExpression><![CDATA[$F{psycho_diagnosis_data}]]></textFieldExpression>
 				</textField>
 			</frame>
-		</band>
+        </band>
 		<band height="40" splitType="Stretch">
 			<property name="com.jaspersoft.studio.unit.height" value="px"/>
 			<printWhenExpression><![CDATA[$F{psycho_begin_date} != null && $F{psycho_begin_date}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{psycho_begin_date}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{psycho_begin_date}.toString().trim())]]></printWhenExpression>
@@ -7154,10 +7199,9 @@
 				</textField>
 			</frame>
 		</band>
-		<band height="60" splitType="Stretch">
-			<property name="com.jaspersoft.studio.unit.height" value="px"/>
-			<printWhenExpression><![CDATA[$F{narcology_diagnosis} != null && $F{narcology_diagnosis}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{narcology_diagnosis}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{narcology_diagnosis}.toString().trim())]]></printWhenExpression>
-			<staticText>
+		<band height="30" splitType="Stretch">
+            <property name="com.jaspersoft.studio.unit.height" value="px"/>
+            <staticText>
 				<reportElement positionType="Float" mode="Opaque" x="0" y="0" width="558" height="30" backcolor="#E7E6E6" uuid="a65b6d4a-7f30-41e1-bbbb-38fbb9b8258f">
 					<property name="com.jaspersoft.studio.unit.x" value="px"/>
 					<property name="com.jaspersoft.studio.unit.width" value="px"/>
@@ -7175,8 +7219,12 @@
 				</textElement>
 				<text><![CDATA[Наркологиялық диспансерлік есеп/Наркологический диспансерный учет]]></text>
 			</staticText>
-			<frame>
-				<reportElement positionType="Float" stretchType="ContainerBottom" x="0" y="30" width="558" height="30" isPrintWhenDetailOverflows="true" uuid="273df75b-a94d-4c9e-bfc7-7042c736c07c">
+        </band>
+        <band height="30" splitType="Stretch">
+            <property name="com.jaspersoft.studio.unit.height" value="px"/>
+            <printWhenExpression><![CDATA[$F{narcology_diagnosis} != null && $F{narcology_diagnosis}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{narcology_diagnosis}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{narcology_diagnosis}.toString().trim())]]></printWhenExpression>
+            <frame>
+				<reportElement positionType="Float" stretchType="ContainerBottom" x="0" y="0" width="558" height="30" isPrintWhenDetailOverflows="true" uuid="273df75b-a94d-4c9e-bfc7-7042c736c07c">
 					<property name="com.jaspersoft.studio.unit.x" value="px"/>
 					<property name="com.jaspersoft.studio.unit.y" value="px"/>
 					<property name="com.jaspersoft.studio.unit.width" value="px"/>
@@ -7235,7 +7283,7 @@
 					<textFieldExpression><![CDATA[$F{narcology_diagnosis_data}]]></textFieldExpression>
 				</textField>
 			</frame>
-		</band>
+        </band>
 		<band height="40" splitType="Stretch">
 			<property name="com.jaspersoft.studio.unit.height" value="px"/>
 			<printWhenExpression><![CDATA[$F{narcology_begin_date} != null && $F{narcology_begin_date}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{narcology_begin_date}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{narcology_begin_date}.toString().trim())]]></printWhenExpression>
@@ -7482,10 +7530,9 @@
 				</textField>
 			</frame>
 		</band>
-		<band height="60" splitType="Stretch">
-			<property name="com.jaspersoft.studio.unit.height" value="px"/>
-			<printWhenExpression><![CDATA[$F{phthisiopulmonology_diagnosis} != null && $F{phthisiopulmonology_diagnosis}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{phthisiopulmonology_diagnosis}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{phthisiopulmonology_diagnosis}.toString().trim())]]></printWhenExpression>
-			<staticText>
+		<band height="30" splitType="Stretch">
+            <property name="com.jaspersoft.studio.unit.height" value="px"/>
+            <staticText>
 				<reportElement positionType="Float" mode="Opaque" x="0" y="0" width="558" height="30" backcolor="#E7E6E6" uuid="817094a1-c389-4b53-88d6-a776bb4a60d2">
 					<property name="com.jaspersoft.studio.unit.x" value="px"/>
 					<property name="com.jaspersoft.studio.unit.width" value="px"/>
@@ -7503,8 +7550,12 @@
 				</textElement>
 				<text><![CDATA[Фтизиопульмонологиялық диспансерлік есеп/Фтизиопульмонологический диспансерный учет]]></text>
 			</staticText>
-			<frame>
-				<reportElement positionType="Float" stretchType="ContainerBottom" x="0" y="30" width="558" height="30" isPrintWhenDetailOverflows="true" uuid="5ff3fbe0-cb55-45b2-b838-f11e47f00bc2">
+        </band>
+        <band height="30" splitType="Stretch">
+            <property name="com.jaspersoft.studio.unit.height" value="px"/>
+            <printWhenExpression><![CDATA[$F{phthisiopulmonology_diagnosis} != null && $F{phthisiopulmonology_diagnosis}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{phthisiopulmonology_diagnosis}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{phthisiopulmonology_diagnosis}.toString().trim())]]></printWhenExpression>
+            <frame>
+				<reportElement positionType="Float" stretchType="ContainerBottom" x="0" y="0" width="558" height="30" isPrintWhenDetailOverflows="true" uuid="5ff3fbe0-cb55-45b2-b838-f11e47f00bc2">
 					<property name="com.jaspersoft.studio.unit.x" value="px"/>
 					<property name="com.jaspersoft.studio.unit.y" value="px"/>
 					<property name="com.jaspersoft.studio.unit.width" value="px"/>
@@ -7563,7 +7614,7 @@
 					<textFieldExpression><![CDATA[$F{phthisiopulmonology_diagnosis_data}]]></textFieldExpression>
 				</textField>
 			</frame>
-		</band>
+        </band>
 		<band height="40" splitType="Stretch">
 			<property name="com.jaspersoft.studio.unit.height" value="px"/>
 			<printWhenExpression><![CDATA[$F{phthisiopulmonology_begin_date} != null && $F{phthisiopulmonology_begin_date}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{phthisiopulmonology_begin_date}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{phthisiopulmonology_begin_date}.toString().trim())]]></printWhenExpression>
@@ -7810,10 +7861,9 @@
 				</textField>
 			</frame>
 		</band>
-		<band height="70" splitType="Stretch">
-			<property name="com.jaspersoft.studio.unit.height" value="px"/>
-			<printWhenExpression><![CDATA[$F{declaration_type} != null && $F{declaration_type}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{declaration_type}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{declaration_type}.toString().trim())]]></printWhenExpression>
-			<staticText>
+		<band height="30" splitType="Stretch">
+            <property name="com.jaspersoft.studio.unit.height" value="px"/>
+            <staticText>
 				<reportElement positionType="Float" mode="Opaque" x="0" y="0" width="558" height="30" backcolor="#E7E6E6" uuid="f5adf36a-e41a-4f26-8cab-0e5c9392ce28">
 					<property name="com.jaspersoft.studio.unit.x" value="px"/>
 					<property name="com.jaspersoft.studio.unit.width" value="px"/>
@@ -7831,8 +7881,12 @@
 				</textElement>
 				<text><![CDATA[Декларацияны тапсыру туралы мәліметтер/Сведения о сдаче декларации]]></text>
 			</staticText>
-			<frame>
-				<reportElement positionType="Float" stretchType="ContainerBottom" x="0" y="30" width="558" height="40" isPrintWhenDetailOverflows="true" uuid="f178abbe-9219-4b96-b4be-e760b9f41cc3">
+        </band>
+        <band height="40" splitType="Stretch">
+            <property name="com.jaspersoft.studio.unit.height" value="px"/>
+            <printWhenExpression><![CDATA[$F{declaration_type} != null && $F{declaration_type}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{declaration_type}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{declaration_type}.toString().trim())]]></printWhenExpression>
+            <frame>
+				<reportElement positionType="Float" stretchType="ContainerBottom" x="0" y="0" width="558" height="40" isPrintWhenDetailOverflows="true" uuid="f178abbe-9219-4b96-b4be-e760b9f41cc3">
 					<property name="com.jaspersoft.studio.unit.x" value="px"/>
 					<property name="com.jaspersoft.studio.unit.y" value="pixel"/>
 					<property name="com.jaspersoft.studio.unit.width" value="px"/>
@@ -7893,7 +7947,7 @@
 					<textFieldExpression><![CDATA[$F{declaration_type_data}]]></textFieldExpression>
 				</textField>
 			</frame>
-		</band>
+        </band>
 		<band height="50" splitType="Stretch">
 			<property name="com.jaspersoft.studio.unit.height" value="px"/>
 			<printWhenExpression><![CDATA[$F{declaration_accept_date} != null && $F{declaration_accept_date}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{declaration_accept_date}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{declaration_accept_date}.toString().trim())]]></printWhenExpression>
@@ -8657,9 +8711,9 @@
 				</textField>
 			</frame>
 		</band>
-		<band height="60">
-			<printWhenExpression><![CDATA[$F{operational_status} != null && $F{operational_status}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{operational_status}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{operational_status}.toString().trim())]]></printWhenExpression>
-			<staticText>
+		<band height="30" splitType="Stretch">
+            <property name="com.jaspersoft.studio.unit.height" value="px"/>
+            <staticText>
 				<reportElement positionType="Float" mode="Opaque" x="0" y="0" width="558" height="30" backcolor="#E7E6E6" uuid="8071dba5-00b1-40cb-9a06-3ea083c7414d">
 					<property name="com.jaspersoft.studio.unit.y" value="px"/>
 					<property name="com.jaspersoft.studio.unit.x" value="px"/>
@@ -8675,8 +8729,12 @@
 				</textElement>
 				<text><![CDATA[Жедел-анықтамалық картотека есебі бойынша тексеру/Проверка по учетам оперативно-справочной картотеки]]></text>
 			</staticText>
-			<frame>
-				<reportElement positionType="Float" stretchType="ContainerBottom" x="0" y="30" width="558" height="30" uuid="c11e1f47-81ac-4bb2-aa87-24e0e9af1657">
+        </band>
+        <band height="30" splitType="Stretch">
+            <property name="com.jaspersoft.studio.unit.height" value="px"/>
+            <printWhenExpression><![CDATA[$F{operational_status} != null && $F{operational_status}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{operational_status}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{operational_status}.toString().trim())]]></printWhenExpression>
+            <frame>
+				<reportElement positionType="Float" stretchType="ContainerBottom" x="0" y="0" width="558" height="30" uuid="c11e1f47-81ac-4bb2-aa87-24e0e9af1657">
 					<property name="com.jaspersoft.studio.unit.y" value="px"/>
 					<property name="com.jaspersoft.studio.unit.height" value="px"/>
 					<property name="com.jaspersoft.studio.unit.x" value="px"/>
@@ -8720,7 +8778,7 @@
 					<textFieldExpression><![CDATA[$F{operational_status}]]></textFieldExpression>
 				</textField>
 			</frame>
-		</band>
+        </band>
 		<band height="30" splitType="Stretch">
 			<property name="com.jaspersoft.studio.unit.height" value="px"/>
 			<printWhenExpression><![CDATA[$F{operational_reference_department} != null && $F{operational_reference_department}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{operational_reference_department}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{operational_reference_department}.toString().trim())]]></printWhenExpression>
@@ -8869,9 +8927,9 @@
 				</textField>
 			</frame>
 		</band>
-		<band height="60" splitType="Stretch">
-			<printWhenExpression><![CDATA[$F{confirmation_status} != null && $F{confirmation_status}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{confirmation_status}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{confirmation_status}.toString().trim())]]></printWhenExpression>
-			<staticText>
+		<band height="30" splitType="Stretch">
+            <property name="com.jaspersoft.studio.unit.height" value="px"/>
+            <staticText>
 				<reportElement positionType="Float" mode="Opaque" x="0" y="0" width="558" height="30" backcolor="#E7E6E6" uuid="73d6355c-de46-4b9c-89d8-8c33b5fa3702">
 					<property name="com.jaspersoft.studio.unit.y" value="px"/>
 					<property name="com.jaspersoft.studio.unit.x" value="px"/>
@@ -8887,8 +8945,12 @@
 				</textElement>
 				<text><![CDATA[Жұмыс/оқу орнын растау және сипаттайтын мәліметтер сұрату/Подтверждение мест работы/учебы и сбор характеризующих данных]]></text>
 			</staticText>
-			<frame>
-				<reportElement positionType="Float" stretchType="ContainerBottom" x="0" y="30" width="558" height="30" uuid="3f9c2824-a05b-4c12-a5c9-136f1f8fa0f4">
+        </band>
+        <band height="30" splitType="Stretch">
+            <property name="com.jaspersoft.studio.unit.height" value="px"/>
+            <printWhenExpression><![CDATA[$F{confirmation_status} != null && $F{confirmation_status}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{confirmation_status}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{confirmation_status}.toString().trim())]]></printWhenExpression>
+            <frame>
+				<reportElement positionType="Float" stretchType="ContainerBottom" x="0" y="0" width="558" height="30" uuid="3f9c2824-a05b-4c12-a5c9-136f1f8fa0f4">
 					<property name="com.jaspersoft.studio.unit.y" value="px"/>
 					<property name="com.jaspersoft.studio.unit.height" value="px"/>
 					<property name="com.jaspersoft.studio.unit.x" value="px"/>
@@ -8932,7 +8994,7 @@
 					<textFieldExpression><![CDATA[$F{confirmation_status}]]></textFieldExpression>
 				</textField>
 			</frame>
-		</band>
+        </band>
 		<band height="30" splitType="Stretch">
 			<property name="com.jaspersoft.studio.unit.height" value="px"/>
 			<printWhenExpression><![CDATA[$F{confirmation_department} != null && $F{confirmation_department}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{confirmation_department}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{confirmation_department}.toString().trim())]]></printWhenExpression>
@@ -9178,9 +9240,9 @@
 				</textField>
 			</frame>
 		</band>
-		<band height="60">
-			<printWhenExpression><![CDATA[$F{internet_department} != null && $F{internet_department}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{internet_department}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{internet_department}.toString().trim())]]></printWhenExpression>
-			<staticText>
+		<band height="30" splitType="Stretch">
+            <property name="com.jaspersoft.studio.unit.height" value="px"/>
+            <staticText>
 				<reportElement positionType="Float" mode="Opaque" x="0" y="0" width="558" height="30" backcolor="#E7E6E6" uuid="c47d0b46-d001-408f-bb7a-1b176b204038">
 					<property name="com.jaspersoft.studio.unit.y" value="px"/>
 					<property name="com.jaspersoft.studio.unit.x" value="px"/>
@@ -9196,8 +9258,12 @@
 				</textElement>
 				<text><![CDATA[Интернет желісіндегі құқыққа қайшы іс-әрекеттерді тексеру/Запрос на проверку на противоправные действия в сети Интернет]]></text>
 			</staticText>
-			<frame>
-				<reportElement positionType="Float" stretchType="ContainerBottom" x="0" y="30" width="558" height="30" uuid="cf266a77-4fc0-41a9-a816-2bf14beda5f1">
+        </band>
+        <band height="30" splitType="Stretch">
+            <property name="com.jaspersoft.studio.unit.height" value="px"/>
+            <printWhenExpression><![CDATA[$F{internet_department} != null && $F{internet_department}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{internet_department}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{internet_department}.toString().trim())]]></printWhenExpression>
+            <frame>
+				<reportElement positionType="Float" stretchType="ContainerBottom" x="0" y="0" width="558" height="30" uuid="cf266a77-4fc0-41a9-a816-2bf14beda5f1">
 					<property name="com.jaspersoft.studio.unit.height" value="px"/>
 					<property name="com.jaspersoft.studio.unit.x" value="px"/>
 					<property name="com.jaspersoft.studio.unit.y" value="px"/>
@@ -9241,7 +9307,7 @@
 					<textFieldExpression><![CDATA[$F{internet_department}]]></textFieldExpression>
 				</textField>
 			</frame>
-		</band>
+        </band>
 		<band height="30" splitType="Stretch">
 			<property name="com.jaspersoft.studio.unit.height" value="px"/>
 			<staticText>
@@ -9322,9 +9388,9 @@
 				<text><![CDATA[Құжат қоса беріледі/Документ прилагается]]></text>
 			</staticText>
 		</band>
-		<band height="50" splitType="Stretch">
-			<printWhenExpression><![CDATA[$F{getcontact_nickname} != null && $F{getcontact_nickname}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{getcontact_nickname}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{getcontact_nickname}.toString().trim())]]></printWhenExpression>
-			<staticText>
+		<band height="30" splitType="Stretch">
+            <property name="com.jaspersoft.studio.unit.height" value="px"/>
+            <staticText>
 				<reportElement positionType="Float" mode="Opaque" x="0" y="0" width="558" height="30" backcolor="#E7E6E6" uuid="a8daa7f7-8564-40e9-9a5c-cd1d3f1ec560">
 					<property name="com.jaspersoft.studio.unit.y" value="px"/>
 				</reportElement>
@@ -9339,8 +9405,12 @@
 				</textElement>
 				<text><![CDATA[Getcontact қосымшасынан алынған мәліметтер/Сведения из приложения Getcontact ]]></text>
 			</staticText>
-			<frame>
-				<reportElement positionType="Float" stretchType="ContainerBottom" x="0" y="30" width="558" height="20" uuid="3a05a4a0-fa09-44d2-a021-4d5ca3b372ca">
+        </band>
+        <band height="20" splitType="Stretch">
+            <property name="com.jaspersoft.studio.unit.height" value="px"/>
+            <printWhenExpression><![CDATA[$F{getcontact_nickname} != null && $F{getcontact_nickname}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{getcontact_nickname}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{getcontact_nickname}.toString().trim())]]></printWhenExpression>
+            <frame>
+				<reportElement positionType="Float" stretchType="ContainerBottom" x="0" y="0" width="558" height="20" uuid="3a05a4a0-fa09-44d2-a021-4d5ca3b372ca">
 					<property name="com.jaspersoft.studio.unit.x" value="px"/>
 					<property name="com.jaspersoft.studio.unit.y" value="px"/>
 					<property name="com.jaspersoft.studio.unit.width" value="px"/>
@@ -9373,7 +9443,7 @@
 					<textFieldExpression><![CDATA[$F{getcontact_nickname}]]></textFieldExpression>
 				</textField>
 			</frame>
-		</band>
+        </band>
 		<band height="30" splitType="Stretch">
 			<property name="com.jaspersoft.studio.unit.height" value="px"/>
 			<printWhenExpression><![CDATA[$F{getcontact_date_source} != null && $F{getcontact_date_source}.toString().trim().length() > 0 && !"Мәліметтер жоқ/Нет данных".equals($F{getcontact_date_source}.toString().trim()) && !"Мәліметтер жоқ / Нет данных".equals($F{getcontact_date_source}.toString().trim())]]></printWhenExpression>
