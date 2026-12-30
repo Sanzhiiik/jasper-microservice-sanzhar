@@ -12,6 +12,8 @@ docker-compose.override.yml
 
 ### Build artifacts that must never go into git ###
 *.tar
+*.tar.gz
+*.tgz
 build.log
 
 ### STS ###
